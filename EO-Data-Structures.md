@@ -22,3 +22,35 @@ A small list of resources when thinking about data structures for EO data
 
 * rasterio
 * xarray
+
+## Xarray Ecoystem.
+
+> Below are some packages highlighting some key packages within the xarray ecosystem. More information can be found [here](https://docs.xarray.dev/en/stable/ecosystem.html).
+
+### Coordinate Reference System (CRS)
+
+> Many times we need to do affine transformations
+
+**[rioxarray](https://corteva.github.io/rioxarray/stable/index.html)** a nice package which interfaces easily with polygons.
+
+---
+
+### Regridding
+
+> We define regridding as
+
+**[xarray-regrid](https://github.com/EXCITED-CO2/xarray-regrid)**. A simple package to regrid some data given some target grid for rectilinear grids.
+
+**[xesmf](https://xesmf.readthedocs.io/en/stable/)**. A package to regrid some rectilinear AND curvilinear data given some target grid.
+
+**[pyinterp](https://pangeo-pyinterp.readthedocs.io/en/latest/)**. A package to regrid rectilinear data and unstructured data to some target grid or coordinates.
+
+---
+
+### Masks
+
+> Many times we need to define masks
+
+**[regionmask](https://regionmask.readthedocs.io/en/stable/)**. A simple package to create masks given some polygon.
+
+
