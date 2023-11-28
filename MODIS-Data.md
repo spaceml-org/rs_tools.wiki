@@ -1,5 +1,13 @@
 Below are some notes or ways that one can acquire MODIS data.
 
+## MODIS Data
+
+* [Naming Conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions)
+
+
+
+## Software Tools
+
 **Google Earth Engine**. There are a few readily available 
 
 * [gee-tool](https://github.com/gee-community/gee_tools)
