@@ -23,10 +23,12 @@ A small list of resources when thinking about data structures for EO data
 * rasterio
 * xarray
 
-## Xarray Ecoystem.
+## Xarray Ecosystem.
 
 > Below are some packages highlighting some key packages within the xarray ecosystem. More information can be found [here](https://docs.xarray.dev/en/stable/ecosystem.html).
 
+
+---
 ### Coordinate Reference System (CRS)
 
 > Many times we need to do affine transformations
@@ -52,5 +54,15 @@ A small list of resources when thinking about data structures for EO data
 > Many times we need to define masks
 
 **[regionmask](https://regionmask.readthedocs.io/en/stable/)**. A simple package to create masks given some polygon.
+
+---
+### Scale
+
+> We often need to deal with a large amount of data which is more
+
+**[Dask Ecosystem]()**.
+
+**[xarray-beam](https://xarray-beam.readthedocs.io/en/latest/index.html)**.
+
 
 
