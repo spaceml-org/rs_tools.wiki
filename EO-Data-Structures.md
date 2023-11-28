@@ -65,4 +65,10 @@ A small list of resources when thinking about data structures for EO data
 **[xarray-beam](https://xarray-beam.readthedocs.io/en/latest/index.html)**.
 
 
+---
+### Misc.
+
+**[pint-xarray](https://pint-xarray.readthedocs.io/en/stable/index.html)**. Dealing with units.
+
+
 
