@@ -31,6 +31,14 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 
 ### Processing Levels
 
+* Level-0: Raw instrument measurements (swath product)
+* Level-1A: Scans of raw radiances in counts (swath product)
+* Level-1B: Calibrated radiances at 250, 500, 1000 m resolution (swath product)
+* Level-2: Derived geophysical variables at the same resolution and location as Level-1 source data (swath products)
+* Level-2G: Level-2 data mapped on a uniform space-time grid scale (Sinusoidal)
+* Level-3: Gridded variables in derived spatial and/or temporal resolutions
+* Level-4: Model output or results from analyses of lower-level data
+
 ### Naming Conventions
 
 > The MODIS data files are named according to the following [naming conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions): **SATXX.AYYYYDD.HHDD.CCC.YYYYDDDHHMMSS.hdf**
