@@ -5,3 +5,5 @@ Below are some notes on NOAA's GOES satellites, specifically focussing on the [A
 ## ABI Data
 
 ## Software Tools
+
+## Q&A
