@@ -52,6 +52,10 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 
 ### Day & Night Mode
 
+> MODIS continuously collects measurements in either **day mode**, **night mode**, or **mixed mode**, depending on the time of day of the are under observation. During each orbit, 9 **day mode**, 9 **night mode**, and 2 **mixed mode** granules are measured respectively.
+> To reduce storage space and transmission of files containing no useful data, Level-1B allows writing of 250 m and 500 m data files to be turned off for granules that contain no day mode scans. When data are transmitted in night mode, the Reflective Solar Bands (bands 1-19) are empty and appear to contain fill values of "65535".
+> While **day** and **mixed mode** files are usually 200-300 MB large, **night mode** files are often <100 MB.
+ 
 ## Software Tools
 
 **Google Earth Engine**.
