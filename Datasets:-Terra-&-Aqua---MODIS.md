@@ -42,9 +42,11 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 * CCC: Collection
 * YYYYDDDHHMMSS: Julian Day of Production
 
+### Day & Night Mode
+
 ## Software Tools
 
-**Google Earth Engine**. There are a few readily available 
+**Google Earth Engine**.
 
 * [gee-tool](https://github.com/gee-community/gee_tools)
 * [wxee](https://wxee.readthedocs.io/en/latest/) - xarray-based
@@ -61,5 +63,5 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 **Noah**
 
 * How long it takes to download an image or set of images this way?
-* Is there a "cutoff" date for when the images aren't available?
-* Can you pre-filter based on cloud coverage?
+* Is there a "cutoff" date for when the images aren't available? --> Still collecting data today.
+* Can you pre-filter based on cloud coverage? --> I don't think so?
