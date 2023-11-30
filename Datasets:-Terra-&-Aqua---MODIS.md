@@ -2,7 +2,8 @@ Below are some notes on NASA's Terra and Aqua satellites, specifically focussing
 
 ## Terra & Aqua Satellites
 
-The [Terra](https://terra.nasa.gov/) and [Aqua](https://aqua.nasa.gov/) satellites, launched in 1999 and 2002 respectively, are cornerstones in NASA's Earth Observation Program, and have collected invaluable measurements of Earth's land, oceans, cryosphere and atmosphere over the last two decades. Both satellites follow a near-polar, Sun-synchronous orbit, i.e. they pass over the same point on Earth at the same time each day. Terra orbits the Earth as part of the Morning Train, while Aqua is part of the Afternoon Train of satellites.
+> The [Terra](https://terra.nasa.gov/) and [Aqua](https://aqua.nasa.gov/) satellites, launched in 1999 and 2002 respectively, are cornerstones in NASA's Earth Observation Program, and have collected invaluable measurements of Earth's land, oceans, cryosphere and atmosphere over the last two decades. 
+> Both satellites follow a near-polar, Sun-synchronous orbit, i.e. they pass over the same point on Earth at the same time each day. Terra orbits the Earth as part of the Morning Train, while Aqua is part of the [Afternoon Train](https://en.wikipedia.org/wiki/A-train_(satellite_constellation)) of satellites. Both satellites image the same part of Earth approximately 3 hours apart, and together provide global coverage every 1 - 2 days.
 
 ### Terra Instruments:
 * [Advanced Spaceborne Thermal Emission and Reflection Radiometer](https://terra.nasa.gov/about/terra-instruments/aster) (ASTER)
@@ -11,7 +12,7 @@ The [Terra](https://terra.nasa.gov/) and [Aqua](https://aqua.nasa.gov/) satellit
 * [Moderate Resolution Imaging Spectrometer](https://terra.nasa.gov/about/terra-instruments/modis) (MODIS)
 * [Measurement of Pollution in the Troposphere](https://terra.nasa.gov/about/terra-instruments/mopitt) (MOPITT)
 
-### Aqua Instruments:
+### Aqua Instruments:
 * [Atmospheric Infrared Sounder](https://aqua.nasa.gov/content/airs) (AIRS)
 * [Advanced Microwave Sounding Unit ](https://aqua.nasa.gov/content/amsu) (AMS-U)
 * [Humidity Sounder for Brazil](https://aqua.nasa.gov/content/hsb) (HSB)
@@ -19,8 +20,20 @@ The [Terra](https://terra.nasa.gov/) and [Aqua](https://aqua.nasa.gov/) satellit
 * [Moderate Resolution Imaging Spectrometer](https://aqua.nasa.gov/modis) (MODIS)
 * [Cloud's and the Earth's Radiant Energy System](https://aqua.nasa.gov/ceres) (CERES)
 
-
 ## MODIS Data
+
+### Spectral Bands & Resolution
+
+Both satellites share the MODIS instrument, which collects data in 36 spectral channels:
+
+<img width="261" alt="Screenshot 2023-11-30 at 15 03 17" src="https://github.com/spaceml-org/rs_tools/assets/32869829/e4e3a294-a68f-4314-9396-d446ffe18231">
+
+> Photo Credit: Wikipedia
+
+### Processing Levels
+
+### Naming Conventions
+
 
 * [Naming Conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions)
 
@@ -42,7 +55,6 @@ The [Terra](https://terra.nasa.gov/) and [Aqua](https://aqua.nasa.gov/) satellit
 
 **Noah**
 
-* spectral bands of Modis & it's resolution? Max AoI size?
 * How long it takes to download an image or set of images this way?
 * Is there a "cutoff" date for when the images aren't available?
 * Can you pre-filter based on cloud coverage?
