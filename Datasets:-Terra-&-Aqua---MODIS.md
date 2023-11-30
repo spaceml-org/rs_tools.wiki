@@ -1,10 +1,10 @@
-Below are some notes or ways that one can acquire MODIS data.
+Below are some notes on NASA's Terra and Aqua satellites, specifically focussing on the [Moderate Resolution Imaging Spectrometer](https://modis.gsfc.nasa.gov/about/) (MODIS).
+
+## Terra & Aqua Satellites
 
 ## MODIS Data
 
 * [Naming Conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions)
-
-
 
 ## Software Tools
 
