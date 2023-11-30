@@ -21,8 +21,7 @@ Below are some notes on NASA's Terra and Aqua satellites, specifically focussing
 * [Cloud's and the Earth's Radiant Energy System](https://aqua.nasa.gov/ceres) (CERES)
 
 ## MODIS Data
-
-### Spectral Bands & Resolution
+### Spectral Bands & Resolution
 
 Both satellites share the MODIS instrument, which collects data in 36 spectral channels:
 
@@ -30,12 +29,18 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 
 > Photo Credit: Wikipedia
 
-### Processing Levels
+### Processing Levels
 
 ### Naming Conventions
 
+> The MODIS data files are named according to the following [naming conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions): **SATXX.AYYYYDD.HHDD.CCC.YYYYDDDHHMMSS.hdf**
 
-* [Naming Conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions)
+* SAT: Satellite (Terra -> MOD, Aqua -> MYD, Combined Product -> MCD)
+* XX: Other product details
+* AYYYYDD: Julian Day of Acquisition
+* HHDD: Time of Acquisition
+* CCC: Collection
+* YYYYDDDHHMMSS: Julian Day of Production
 
 ## Software Tools
 
