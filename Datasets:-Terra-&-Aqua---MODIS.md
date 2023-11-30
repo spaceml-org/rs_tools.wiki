@@ -2,6 +2,24 @@ Below are some notes on NASA's Terra and Aqua satellites, specifically focussing
 
 ## Terra & Aqua Satellites
 
+The [Terra](https://terra.nasa.gov/) and [Aqua](https://aqua.nasa.gov/) satellites, launched in 1999 and 2002 respectively, are cornerstones in NASA's Earth Observation Program, and have collected invaluable measurements of Earth's land, oceans, cryosphere and atmosphere over the last two decades. Both satellites follow a near-polar, Sun-synchronous orbit, i.e. they pass over the same point on Earth at the same time each day. Terra orbits the Earth as part of the Morning Train, while Aqua is part of the Afternoon Train of satellites.
+
+### Terra Instruments:
+* [Advanced Spaceborne Thermal Emission and Reflection Radiometer](https://terra.nasa.gov/about/terra-instruments/aster) (ASTER)
+* [Clouds and the Earth’s Radiant Energy System](https://terra.nasa.gov/about/terra-instruments/ceres) (CERES)
+* [Multi-angle Imaging SpectroRadiometer](https://terra.nasa.gov/about/terra-instruments/misr) (MISR)
+* [Moderate Resolution Imaging Spectrometer](https://terra.nasa.gov/about/terra-instruments/modis) (MODIS)
+* [Measurement of Pollution in the Troposphere](https://terra.nasa.gov/about/terra-instruments/mopitt) (MOPITT)
+
+### Aqua Instruments:
+* [Atmospheric Infrared Sounder](https://aqua.nasa.gov/content/airs) (AIRS)
+* [Advanced Microwave Sounding Unit ](https://aqua.nasa.gov/content/amsu) (AMS-U)
+* [Humidity Sounder for Brazil](https://aqua.nasa.gov/content/hsb) (HSB)
+* [Advanced Microwave Scanning Radiometer for EOS](https://aqua.nasa.gov/content/amsr-e) (AMSR-E)
+* [Moderate Resolution Imaging Spectrometer](https://aqua.nasa.gov/modis) (MODIS)
+* [Cloud's and the Earth's Radiant Energy System](https://aqua.nasa.gov/ceres) (CERES)
+
+
 ## MODIS Data
 
 * [Naming Conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions)
