@@ -44,7 +44,7 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 > The MODIS data files are named according to the following [naming conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions): **SATXX.AYYYYDD.HHDD.CCC.YYYYDDDHHMMSS.hdf**
 
 * SAT: Satellite (Terra -> MOD, Aqua -> MYD, Combined Product -> MCD)
-* XX: Other product details
+* XX: Other product details (e.g. QKM -> 250 m, HKM -> 500 m, 1KM -> 1000 m resolution)
 * AYYYYDD: Julian Day of Acquisition
 * HHDD: Time of Acquisition
 * CCC: Collection
