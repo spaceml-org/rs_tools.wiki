@@ -6,4 +6,4 @@ Below are some notes on NOAA's GOES satellites, specifically focussing on the [A
 
 ## Software Tools
 
-## Q&A
+## Q/A
