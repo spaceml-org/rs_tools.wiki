@@ -66,6 +66,7 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 **Other Tools**
 
 * [modis-tool](https://github.com/fraymio/modis-tools)
+* [py-modis] (http://www.pymodis.org/)
 
 
 
