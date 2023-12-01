@@ -1,6 +1,9 @@
 Below are some notes on NOAA's GOES satellites, specifically focussing on the [Advanced Baseline Imager](https://www.goes-r.gov/spacesegment/abi.html) (ABI).
 
-## GOES Satellites 
+## GOES Satellites
+
+## GOES-16
+> Longitude central point: -75
 
 ## ABI Data
 
