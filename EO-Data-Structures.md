@@ -7,6 +7,11 @@ A small list of resources when thinking about data structures for EO data
 ---
 ## Specific Data Structures
 
+
+### [COG](https://guide.cloudnativegeo.org/)
+
+
+
 > Below are a list of python packages that are specifically designed to handle said data structures.
 
 ### Point Data
