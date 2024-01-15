@@ -78,3 +78,5 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 * How long it takes to download an image or set of images this way?
 * Is there a "cutoff" date for when the images aren't available? --> Still collecting data today.
 * Can you pre-filter based on cloud coverage? --> I don't think so?
+
+* What's the file type?
