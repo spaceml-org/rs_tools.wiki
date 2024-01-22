@@ -55,8 +55,14 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 > MODIS continuously collects measurements in either **day mode**, **night mode**, or **mixed mode**, depending on the time of day of the are under observation. During each orbit, 9 **day mode**, 9 **night mode**, and 2 **mixed mode** granules are measured respectively.
 > To reduce storage space and transmission of files containing no useful data, Level-1B allows writing of 250 m and 500 m data files to be turned off for granules that contain no day mode scans. When data are transmitted in night mode, the Reflective Solar Bands (bands 1-19) are empty and appear to contain fill values of "65535".
 > While **day** and **mixed mode** files are usually 200-300 MB large, **night mode** files are often <100 MB.
+
+### Data Format
+
+
  
-## File Format
+## Data Access
+
+MODIS data can be downloaded vis NASA's EarthData graphical user interface ([https://ladsweb.modaps.eosdis.nasa.gov/search/](https://ladsweb.modaps.eosdis.nasa.gov/search/)) and data archive ([https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61](https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61)), or via the USGS ([https://e4ftl01.cr.usgs.gov/](https://e4ftl01.cr.usgs.gov/)). Note that the latter brings you directly to a US government computer that hosts the MODIS data (MOLA --> AQUA data, MOLT --> TERRA data, MOTA --> AQUA & TERRA data); the terms and conditions of usage should be respected when accessing this resource.
 
 ## Software Tools
 
