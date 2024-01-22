@@ -74,7 +74,7 @@ MODIS data can be downloaded vis NASA's EarthData graphical user interface ([htt
 **Other Tools**
 
 * [modis-tool](https://github.com/fraymio/modis-tools)
-* [pandsat] (https://github.com/SEE-GEO/pansat)
+* [pandsat](https://github.com/SEE-GEO/pansat)
 * [py-modis](http://www.pymodis.org/)
 
 ---
