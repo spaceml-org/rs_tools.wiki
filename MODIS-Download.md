@@ -5,6 +5,8 @@ We can directly use the API developed by NASA.
 
 [Example script](https://github.com/nsidc/earthaccess) showing how we can search the database for the appropriate files.
 
+**Note**: `xarray` doesn’t play nicely with HDF files. So use `rioxarray` instead. [Here](https://www.earthdatascience.org/courses/use-data-open-source-python/hierarchical-data-formats-hdf/open-MODIS-hdf4-files-python/) is a tutorial.
+
 ***
 
 **PyMODIS**
