@@ -62,6 +62,10 @@ The resolution of the instrument is 1 km at the sub-satellite point (SSP) for th
 
 ### Naming Conventions
 
+### Measurement Frequencies
+
+Full disk images are measured every 15 mins.
+
 ### Day & Night Mode
 
 ### Data Format
