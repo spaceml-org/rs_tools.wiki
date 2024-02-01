@@ -62,7 +62,7 @@ MODIS data is provided in the [.hdf file format](https://asdc.larc.nasa.gov/docu
 
 ## Data Access
 
-MODIS data can be downloaded vis NASA's EarthData graphical user interface ([https://ladsweb.modaps.eosdis.nasa.gov/search/](https://ladsweb.modaps.eosdis.nasa.gov/search/)) and data archive ([https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61](https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61)), or via the USGS ([https://e4ftl01.cr.usgs.gov/](https://e4ftl01.cr.usgs.gov/)). Note that the latter brings you directly to a US government computer that hosts the MODIS data (MOLA --> AQUA data, MOLT --> TERRA data, MOTA --> AQUA & TERRA data); the terms and conditions of usage should be respected when accessing this resource. As part of rs_tools, we developed easy-to-use download scripts to download data directly from NASA EarthData.
+MODIS data can be downloaded via NASA's EarthData graphical user interface ([https://ladsweb.modaps.eosdis.nasa.gov/search/](https://ladsweb.modaps.eosdis.nasa.gov/search/)) and data archive ([https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61](https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61)), or via the USGS ([https://e4ftl01.cr.usgs.gov/](https://e4ftl01.cr.usgs.gov/)). Note that the latter brings you directly to a US government computer that hosts the MODIS data (MOLA --> AQUA data, MOLT --> TERRA data, MOTA --> AQUA & TERRA data); the terms and conditions of usage should be respected when accessing this resource. As part of rs_tools, we developed easy-to-use download scripts to download data directly from NASA EarthData.
 
 ## Software Tools
 
