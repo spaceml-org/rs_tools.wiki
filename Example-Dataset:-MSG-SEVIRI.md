@@ -56,6 +56,12 @@ The resolution of the instrument is 1 km at the sub-satellite point (SSP) for th
 
 > Image Credit: Eissa et al. Validation of the Surface Downwelling Solar Irradiance Estimates of the HelioClim-3 Database in Egypt, Remote Sens. 2015, 7(7), 9269-9291, DOI: [10.3390/rs70709269](http://dx.doi.org/10.3390/rs70709269)
 
+An example field-of-view (FOV) of Meteosat-10 (positioned at 0.0° E) is shown below.
+
+![Spatial-resolution-and-coverage-of-the-SEVIRI-instrument-33](https://github.com/spaceml-org/rs_tools/assets/32869829/4501e390-77f6-45f7-b4ba-601a73173c8f)
+
+> Credit: [Eumetsat](https://navigator.eumetsat.int/)
+
 ### Processing Levels
 
 * Level-0:
