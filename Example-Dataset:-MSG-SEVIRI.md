@@ -58,11 +58,17 @@ The resolution of the instrument is 1 km at the sub-satellite point (SSP) for th
 
 ### Instrument Field-of-view
 
-An example field-of-view (FOV) the satellites positioned at 0.0° E and over the Indian Ocean are shown below.
+An example field-of-view (FOV) the satellites positioned at 0.0° E  and over the Indian Ocean are shown below.
 
 <img width="1007" alt="Screenshot 2024-02-01 at 17 43 03" src="https://github.com/spaceml-org/rs_tools/assets/32869829/444fc468-5b40-42f6-9cfb-7e71f4278147">
 
 <img width="1005" alt="Screenshot 2024-02-01 at 17 42 49" src="https://github.com/spaceml-org/rs_tools/assets/32869829/c88e9981-128a-4563-aa47-5c684570bce0">
+
+> Credit: [EUMETSAT](https://navigator.eumetsat.int/)
+
+In addition to the full disk measurements, the rapid scan mode is performed over the following FOV.
+
+<img width="1011" alt="Screenshot 2024-02-01 at 17 44 56" src="https://github.com/spaceml-org/rs_tools/assets/32869829/a371d86f-7d07-466d-9810-dc6f43000a16">
 
 > Credit: [EUMETSAT](https://navigator.eumetsat.int/)
 
