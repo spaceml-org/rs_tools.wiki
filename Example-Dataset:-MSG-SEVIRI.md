@@ -44,7 +44,7 @@ Meteosat-11:
 ## SEVIRI Data
 ### Spectral Bands & Resolution
 
-The SEVIRI instruments measure 12 spectral channels.
+The SEVIRI instruments measure 12 spectral channels. The resolution of the instrument is 4.8 km Instantaneous Field of View (IFOV) / 3 km sampling for narrow channels, and 1.6 km IFOV / 1 km sampling for broad visible channels.
 
 ![MSG-SEVIRI-spectral-channels-VIS-visible-IR-infrared-WV-water-vapour](https://github.com/spaceml-org/rs_tools/assets/32869829/9c61f782-e955-4827-bb64-c76f8221af55)
 
