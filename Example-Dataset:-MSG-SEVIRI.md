@@ -82,6 +82,14 @@ Full disk images are measured every 15 mins.
 
 ## Data Access
 
-SEVIRI data can be downloaded via Eumetsat's Data Access portal.
+SEVIRI data can be downloaded via EUMETSAT's Data Access portal. The following data products are available:
+
+* EO:EUM:DAT:MSG:CLM - Cloud Mask (0 degree position)
+* EO:EUM:DAT:MSG:CLM-IODC - Cloud Mask (Indian Ocean)
+* EO:EUM:DAT:MSG:RSS-CLM - Rapid Scan Cloud Mask
+
+* EO:EUM:DAT:MSG:HRSEVIRI - High Rate SEVIRI Level 1.5 Image Data (0 degree position)
+* EO:EUM:DAT:MSG:HRSEVIRI-IODC - High Rate SEVIRI Level 1.5 Image Data (Indian Ocean)
+* EO:EUM:DAT:MSG:MSG15-RSS - Rapid Scan High Rate SEVIRI Level 1.5 Image Data
 
 ## Software Tools
