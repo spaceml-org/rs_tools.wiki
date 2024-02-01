@@ -58,9 +58,11 @@ The resolution of the instrument is 1 km at the sub-satellite point (SSP) for th
 
 ### Instrument Field-of-view
 
-An example field-of-view (FOV) of Meteosat-10 (positioned at 0.0° E) is shown below.
+An example field-of-view (FOV) the satellites positioned at 0.0° E and over the Indian Ocean are shown below.
 
-<img width="607" alt="Screenshot 2024-02-01 at 17 31 52" src="https://github.com/spaceml-org/rs_tools/assets/32869829/fce2af83-a90d-4a9a-b2cf-7a35a7bec3a2">
+<img width="1007" alt="Screenshot 2024-02-01 at 17 43 03" src="https://github.com/spaceml-org/rs_tools/assets/32869829/444fc468-5b40-42f6-9cfb-7e71f4278147">
+
+<img width="1005" alt="Screenshot 2024-02-01 at 17 42 49" src="https://github.com/spaceml-org/rs_tools/assets/32869829/c88e9981-128a-4563-aa47-5c684570bce0">
 
 > Credit: [EUMETSAT](https://navigator.eumetsat.int/)
 
