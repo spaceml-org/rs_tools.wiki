@@ -27,7 +27,7 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 
 <img width="261" alt="Screenshot 2023-11-30 at 15 03 17" src="https://github.com/spaceml-org/rs_tools/assets/32869829/e4e3a294-a68f-4314-9396-d446ffe18231">
 
-> Photo Credit: Wikipedia
+> Image Credit: Wikipedia
 
 ### Processing Levels
 
