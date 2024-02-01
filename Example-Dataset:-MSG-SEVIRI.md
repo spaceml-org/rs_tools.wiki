@@ -2,7 +2,8 @@ Below are some notes on the Meteosat Second Generation (MSG) Spinning Enhanced V
 
 ## MSG Satellites
 
-The MSG satellite family consists of four operational meteorological satellites in geostationary orbit: Meteosat-8, Meteosat-9, Meteosat-10, and Meteosat-11. All satellites have a primary field of view over Europe. Additional information about launch dates and operational periods is given below. After their main operational period, Meteosat-8 and Meteosat-10 were relocated to perform measurements over the Indian Ocean. During this time, they are referred to as Meteosat-8 (IODC) and Meteosat-10 (IODC).
+The MSG satellite family consists of four operational meteorological satellites in geostationary orbit: Meteosat-8, Meteosat-9, Meteosat-10, and Meteosat-11. Information about launch dates and operational periods is given below. All satellites have a primary field of view over Europe. After their main operational period, Meteosat-8 and Meteosat-10 were relocated to perform measurements over the Indian Ocean. During this time, they are referred to as Meteosat-8 (IODC) and Meteosat-10 (IODC). 
+MSG superseded the Meteosat First Generation (MFG) and is followed by the Metesat Third Generation (MTG). All satellites contain the same instruments, some of which were also flown on other Meteosat satellites.
 
 Meteosat-8:
 * Launch Date: 28 Aug 2002
@@ -35,7 +36,10 @@ Meteosat-11:
 * Position: 9.5° E
 
 ### Instruments:
-* [Spinning Enhanced Visible and Infrared Imager]() (SEVIRI)
+* [Data Collection Service](https://space.oscar.wmo.int/instruments/view/dcs_meteosat) (DCS)
+* [Geostationary Search and Rescue](https://space.oscar.wmo.int/instruments/view/geos_r) (GOES&R)
+* [Geostationary Earth Radiation Budget](https://space.oscar.wmo.int/instruments/view/gerb) (GERB)
+* [Spinning Enhanced Visible and Infrared Imager](https://space.oscar.wmo.int/instruments/view/seviri) (SEVIRI)
 
 ## SEVIRI Data
 ### Spectral Bands & Resolution
