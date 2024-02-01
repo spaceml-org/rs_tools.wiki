@@ -59,6 +59,8 @@ The resolution of the instrument is 1 km at the sub-satellite point (SSP) for th
 ### Processing Levels
 
 * Level-0:
+* Level-1:
+* Level-1.5: geolocated and radiometrically pre-processed image data, ready for further processing. Spacecraft specific effects have been removed.
 
 ### Naming Conventions
 
