@@ -50,7 +50,7 @@ The SEVIRI instruments measure 12 spectral channels.
 
 > Image Credit: Vázquez-Navarro et al. A fast method for the retrieval of integrated longwave and shortwave top-of-atmosphere irradiances from MSG/SEVIRI (RRUMS), Atmospheric Measurement Techniques 5(4):4969-5008 (2012), DOI: [10.5194/amtd-5-4969-2012](http://dx.doi.org/10.5194/amtd-5-4969-2012) 
 
-The resolution of the instruments are 1 km at the sub-satellite point (SSP) for the high resolution visible channel, and 3 km for all other channels. The resolution decreases closer to the image limb.
+The resolution of the instrument is 1 km at the sub-satellite point (SSP) for the high resolution visible (HRV) channel, and 3 km for all other channels. The resolution decreases closer to the image limb.
 
 ![Spatial-resolution-and-coverage-of-the-SEVIRI-instrument-33](https://github.com/spaceml-org/rs_tools/assets/32869829/342dbb99-72e0-4acb-83b3-b3caff63e87c)
 
