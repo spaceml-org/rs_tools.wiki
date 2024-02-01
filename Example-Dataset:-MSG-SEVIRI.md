@@ -62,7 +62,7 @@ An example field-of-view (FOV) of Meteosat-10 (positioned at 0.0° E) is shown b
 
 <img width="607" alt="Screenshot 2024-02-01 at 17 31 52" src="https://github.com/spaceml-org/rs_tools/assets/32869829/fce2af83-a90d-4a9a-b2cf-7a35a7bec3a2">
 
-> Credit: [Eumetsat](https://navigator.eumetsat.int/)
+> Credit: [EUMETSAT](https://navigator.eumetsat.int/)
 
 ### Processing Levels
 
