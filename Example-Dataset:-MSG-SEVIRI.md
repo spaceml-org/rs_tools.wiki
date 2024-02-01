@@ -50,6 +50,10 @@ The SEVIRI instruments measure 12 spectral channels. The resolution of the instr
 
 Credit: Vázquez-Navarro et al. A fast method for the retrieval of integrated longwave and shortwave top-of-atmosphere irradiances from MSG/SEVIRI (RRUMS), Atmospheric Measurement Techniques 5(4):4969-5008 (2012), DOI: [10.5194/amtd-5-4969-2012](http://dx.doi.org/10.5194/amtd-5-4969-2012) 
 
+![Spatial-resolution-and-coverage-of-the-SEVIRI-instrument-33](https://github.com/spaceml-org/rs_tools/assets/32869829/342dbb99-72e0-4acb-83b3-b3caff63e87c)
+
+Credit: Eissa et al. Validation of the Surface Downwelling Solar Irradiance Estimates of the HelioClim-3 Database in Egypt, Remote Sens. 2015, 7(7), 9269-9291, DOI: [10.3390/rs70709269](http://dx.doi.org/10.3390/rs70709269)
+
 ### Processing Levels
 
 * Level-0:
