@@ -33,7 +33,7 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 
 * Level-0: Raw instrument measurements (swath product)
 * Level-1A: Scans of raw radiances in counts (swath product)
-* Level-1B: Calibrated radiances at 250, 500, 1000 m resolution (swath product), given in Watts/m^2/micrometer/steradian
+* Level-1B: Calibrated radiances at 250, 500, 1000 m resolution (swath product)
 * Level-2: Derived geophysical variables at the same resolution and location as Level-1 source data (swath products)
 * Level-2G: Level-2 data mapped on a uniform space-time grid scale (Sinusoidal)
 * Level-3: Gridded variables in derived spatial and/or temporal resolutions
