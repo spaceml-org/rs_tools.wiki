@@ -58,11 +58,11 @@ In this project, we mainly work with Level 1-B data.
 > To reduce storage space and transmission of files containing no useful data, Level-1B allows writing of 250 m and 500 m data files to be turned off for granules that contain no day mode scans. When data are transmitted in night mode, the Reflective Solar Bands (bands 1-19) are empty and appear to contain fill values of "65535".
 > While **day** and **mixed mode** files are usually 200-300 MB large, **night mode** files are often <100 MB.
 
-## Working with Level-1B Granules
+## Working with Level-1B Data
 
 A jupyter notebook on how to download, open, and plot Level-1B data is provided in the main repository. Below, we summarise some of the key takeaways from working with Level-1B data. 
 
-Each Level-1B granule contains multiple data variables, depending on the resolution. The 1KM aggregated data, for instance, contains 27 data variables, including 
+Each Level-1B granule contains multiple data variables, including (1) the science data on a pixel-to-pixel basis, (2) uncertainty information on a pixel-to-pixel basis, (3) geolocation data for the pixels, and (4) metadata. Exactly how many variables are contained in each file depends on the spatial resolution. The 1KM aggregated data, for instance, contains 27 data variables, for which the science data is stored in the following variable names:
 
 **EV_250_Aggr1km_RefSB:** Earth View 250M Aggregated 1km Reflective Solar Bands Scaled Integers
 * Bands: 1, 2
@@ -77,6 +77,8 @@ Each Level-1B granule contains multiple data variables, depending on the resolut
 * Bands: 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36
 
 Note that the data is provided in "scaled integers" and does not yet include units. To convert the scaled integers into radiances (or reflectances), the data needs to be corrected by subtracting the radiance_offsets (reflectance_offsets) and multiplying with the radiance_scales (reflectance_scales). After this correction step, radiances are provided in [$W/m^2/\micro m/sr$], while reflectance is still unit-less. More information on this correction step is provided in the [MODIS Level-1B User Guide](https://ccplot.org/pub/resources/Aqua/MODIS%20Level%201B%20Product%20User%20Guide.pdf).
+
+In addition to the science data, geolocation information is provided for each granule. Note that the size of the latitude/longitude coordinates (406, 271) does not match the size of the data (2030, 1354). This is because geolocation data is only provided for a subset of the pixels.
 
 ## Data Format & Access
 
