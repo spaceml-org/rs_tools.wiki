@@ -39,9 +39,11 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 * Level-3: Gridded variables in derived spatial and/or temporal resolutions
 * Level-4: Model output or results from analyses of lower-level data
 
+In this project, we mainly work with Level 1-B data.
+
 ### Naming Conventions
 
-> The MODIS data files are named according to the following [naming conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions): **SATXX.AYYYYDD.HHDD.CCC.YYYYDDDHHMMSS.hdf**
+> The MODIS Level-1 data files are named according to the following [naming conventions](https://lpdaac.usgs.gov/data/get-started-data/collection-overview/missions/modis-overview/#modis-naming-conventions): **SATXX.AYYYYDD.HHDD.CCC.YYYYDDDHHMMSS.hdf**
 
 * SAT: Satellite (Terra -> MOD, Aqua -> MYD, Combined Product -> MCD)
 * XX: Other product details (e.g. QKM -> 250 m, HKM -> 500 m, 1KM -> 1000 m resolution)
@@ -59,6 +61,8 @@ Both satellites share the MODIS instrument, which collects data in 36 spectral c
 ### Data Format
 
 MODIS data is provided in the [.hdf file format](https://asdc.larc.nasa.gov/documents/tools/hdf.pdf).
+
+### Working with Level-1B MODIS Data
 
 ## Data Access
 
