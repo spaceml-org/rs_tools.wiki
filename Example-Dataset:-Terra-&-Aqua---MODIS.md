@@ -65,18 +65,18 @@ A jupyter notebook on how to download, open, and plot Level-1B data is provided 
 Each Level-1B granule contains multiple data variables, depending on the resolution. The 1KM aggregated data, for instance, contains 27 data variables, including 
 
 **EV_250_Aggr1km_RefSB:** Earth View 250M Aggregated 1km Reflective Solar Bands Scaled Integers
-* Bands: 1,2
+* Bands: 1, 2
 
 **EV_500_Aggr1km_RefSB:** Earth View 500M Aggregated 1km Reflective Solar Bands Scaled Integers
-* Bands: 3,4,5,6,7
+* Bands: 3, 4, 5, 6, 7
 
 **EV_1KM_RefS:** Earth View 1KM Reflective Solar Bands Scaled Integers
-* Bands: 8,9,10,11,12,13lo,13hi,14lo,14hi,15,16,17,18,19,26
+* Bands: 8, 9, 10, 11, 12, 13lo, 13hi, 14lo, 14hi, 15, 16, 17, 18, 19, 26
 
 **EV_1KM_Emissive:** Earth View 1KM Emissive Bands Scaled Integers
-* Bands: 20,21,22,23,24,25,27,28,29,30,31,32,33,34,35,36
+* Bands: 20, 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36
 
-Note that the data is provided in "scaled integers" and does not yet include units. To convert the scaled integers into radiances (or reflectances), the data needs to be corrected by subtracting the radiance_offsets (reflectance_offsets) and multiplying with the radiance_scales (reflectance_scales). After this correction step, radiances are provided in Watts/m$^2$/micrometer/steradian, while reflectance is still unit-less. More information on this correction step is provided in the [MODIS Level-1B User Guide](https://ccplot.org/pub/resources/Aqua/MODIS%20Level%201B%20Product%20User%20Guide.pdf).
+Note that the data is provided in "scaled integers" and does not yet include units. To convert the scaled integers into radiances (or reflectances), the data needs to be corrected by subtracting the radiance_offsets (reflectance_offsets) and multiplying with the radiance_scales (reflectance_scales). After this correction step, radiances are provided in $W/m^2/\micro m/sr$, while reflectance is still unit-less. More information on this correction step is provided in the [MODIS Level-1B User Guide](https://ccplot.org/pub/resources/Aqua/MODIS%20Level%201B%20Product%20User%20Guide.pdf).
 
 ## Data Format & Access
 
