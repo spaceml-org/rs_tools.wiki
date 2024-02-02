@@ -58,15 +58,13 @@ In this project, we mainly work with Level 1-B data.
 > To reduce storage space and transmission of files containing no useful data, Level-1B allows writing of 250 m and 500 m data files to be turned off for granules that contain no day mode scans. When data are transmitted in night mode, the Reflective Solar Bands (bands 1-19) are empty and appear to contain fill values of "65535".
 > While **day** and **mixed mode** files are usually 200-300 MB large, **night mode** files are often <100 MB.
 
-### Data Format
-
-MODIS data is provided in the [.hdf file format](https://asdc.larc.nasa.gov/documents/tools/hdf.pdf).
-
 ### Working with Level-1B Data
 
 Each Level-1B swath granule contains multiple data variables. For instance, the 1km 
 
-## Data Access
+## Data Format & Access
+
+MODIS data is provided in the [.hdf file format](https://asdc.larc.nasa.gov/documents/tools/hdf.pdf).
 
 MODIS data can be downloaded via NASA's EarthData graphical user interface ([https://ladsweb.modaps.eosdis.nasa.gov/search/](https://ladsweb.modaps.eosdis.nasa.gov/search/)) and data archive ([https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61](https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61)), or via the USGS ([https://e4ftl01.cr.usgs.gov/](https://e4ftl01.cr.usgs.gov/)). Note that the latter brings you directly to a US government computer that hosts the MODIS data (MOLA --> AQUA data, MOLT --> TERRA data, MOTA --> AQUA & TERRA data); the terms and conditions of usage should be respected when accessing this resource. As part of rs_tools, we developed easy-to-use download scripts to download data directly from NASA EarthData.
 
