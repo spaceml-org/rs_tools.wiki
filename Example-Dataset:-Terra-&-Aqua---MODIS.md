@@ -62,7 +62,9 @@ In this project, we mainly work with Level 1-B data.
 
 MODIS data is provided in the [.hdf file format](https://asdc.larc.nasa.gov/documents/tools/hdf.pdf).
 
-### Working with Level-1B MODIS Data
+### Working with Level-1B Data
+
+Each Level-1B swath granule contains multiple data variables. For instance, the 1km 
 
 ## Data Access
 
