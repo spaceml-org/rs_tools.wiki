@@ -31,7 +31,11 @@ A small list of resources when thinking about data structures for EO data
 ***
 ## ML-Compatible Data Structures
 
-There are a number of data structures we can use.
+There are a number of data structures we can use. We can partition them into two types of datasets: 1) *GeoDataset* and 2) *Non-GeoDataset*. We will outline them below.
+
+### GeoDatasets
+
+These are datasets which have values but also have important meta-data related to the coordinates and geospatial positioning. Something like xarray, rasterio or geopandas.
 
 **GeoTiff**
 
@@ -40,13 +44,38 @@ There are a number of data structures we can use.
 xds["name_of_variable"].rio.to_raster('path/to/file/file.tif')
 ```
 
+**NetCDF**
+
+```python
+# save dataset
+xds[“variable”].to_netcdf(“path/to/file/file.nc”)
+```
+
+### NonGeoDataset
+
+These are datasets which have the values but do not keep the meta-data contained within the same dataset.
+
 **Numpy Array**
 
 ```python
+# convert to array
+np_data: Array = xds[“variable”].values.astype(np.float32)
+
 # save dataset to numpy array
-np.save(“path/to/file/file.npy”, xds[“name_of_variable”].values)
+np.save(“path/to/file/file.npy”, data)
 ```
 
+**Generic Image**
+
+```python
+from imageio import imsave
+
+# convert to image
+image: Array = xds[“variable”].values.astype(np.uint8)
+
+# save as image
+imsave(save_path, image)
+```
 
 ***
 
