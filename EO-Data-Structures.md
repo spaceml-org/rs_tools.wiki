@@ -28,6 +28,28 @@ A small list of resources when thinking about data structures for EO data
 * rasterio
 * xarray
 
+***
+## ML-Compatible Data Structures
+
+There are a number of data structures we can use.
+
+**GeoTiff**
+
+```python
+# save dataset
+xds["name_of_variable"].rio.to_raster('path/to/file/file.tif')
+```
+
+**Numpy Array**
+
+```python
+# save dataset to numpy array
+np.save(“path/to/file/file.npy”, xds[“name_of_variable”].values)
+```
+
+
+***
+
 ## Xarray Ecosystem.
 
 > Below are some packages highlighting some key packages within the xarray ecosystem. More information can be found [here](https://docs.xarray.dev/en/stable/ecosystem.html).
