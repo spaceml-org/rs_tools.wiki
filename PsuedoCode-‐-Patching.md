@@ -77,15 +77,18 @@ In this case, we will create a dataset that does some preprocessing on-the-fly. 
 
 **PseudoCode**
 
-```Python
+```python
 # get analysis ready data files
 analysis_ready_files: List[str] = […]
+
 # load transform params, init transform
-transform_params: Dict = …
-Transformer = init_transformer(transform_params)
+transform_params: PyTree = …
+Transformer: Callable = init_transformer(transform_params)
+
 # initialize patch parameters
-patch_size = dict(lon=256, lat=256)
-stride = dict(lon=64, lat=64)
+patch_size: Dataclass = Dataclass(lon=256, lat=256)
+stride: Dataclass = Dataclass(lon=64, lat=64)
+
 # initialize dataset
 ds: Dataset = Dataset(
 	analysis_ready_files, 
@@ -103,7 +106,7 @@ sample: Tensor[“1 C 256 256”] = ds.sample(1)
 There are a number of libraries that offer this patching strategy.
 
 * [xrpatcher](https://github.com/jejjohnson/xrpatcher/tree/main) is a lightweight patcher for `xarray.Dataset` structures which can easily be composed with [PyTorch Datasets](https://github.com/jejjohnson/xrpatcher/blob/main/notebooks/pytorch_integration.ipynb).
-* [https://torchgeo.readthedocs.io/en/stable/api/datasets.html) provide some lightweight datasets for rasters and vectors and include geo information. 
+* [torchgeo](https://torchgeo.readthedocs.io/en/stable/api/datasets.html) provide some lightweight datasets for rasters and vectors and include geo information. 
 * [Raster-Vision](https://rastervision.io/)
 
 
