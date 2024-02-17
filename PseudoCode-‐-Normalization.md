@@ -1,4 +1,22 @@
 
+## Examples ML
+
+### PyTorch
+
+```python
+import torchvision.transforms as T
+
+transform = A.Normalize(mean=mean, std=std)
+
+def transform(sample):
+  image = sample["image"].numpy().transpose(1,2,0)
+  image = augmentation(image=image)["image"]
+  return dict(image=image)
+
+```
+
+* More Examples - [SatClip](https://github.com/microsoft/satclip/blob/main/satclip/datamodules/transforms.py)
+
 ## `xarray`
 
 ### Dask Parallelization
@@ -81,7 +99,8 @@ def operator(file: str):
 
 # calculate difference of each file
 variances: List[Array] = list(map(f, list_of_files))
-# calculate meanvariance: Array = sum(variances) / (len(variances) — 1)
+# calculate mean
+variance: Array = sum(variances) / (len(variances) — 1)
 ```
 
 ## Parallelization
