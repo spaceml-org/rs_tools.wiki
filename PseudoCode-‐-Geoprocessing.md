@@ -38,6 +38,11 @@ def convert_x_y_to_lat_lon(crs: str, x: list[float], y: list[float]) -> tuple[fl
     lons, lats = transformer.transform(x, y)
     return lons, lats
 
+def convert_lat_lon_to_x_y(crs: str, lon: list[float], lat: list[float]) -> tuple[float, float]:
+    transformer = pyproj.Transformer.from_crs("epsg:4326", crs)
+    x, y = transformer.transform(lon, lat
+    return x, y
+
 def calc_latlon(ds: xr.Dataset) -> xr.Dataset:
     XX, YY = np.meshgrid(ds.x.data, ds.y.data)
     lons, lats = convert_x_y_to_lat_lon(ds.rio.crs, XX, YY)
@@ -79,7 +84,7 @@ def create_interp_mesh_2D(ds: xr.DataArray):
     )
     return mesh
 
-def resample_goes16(da: xr.DataArray, resolution: tuple(float)=(0.25, 0.25)):
+def resample_lonlat(da: xr.DataArray, resolution: tuple(float)=(0.25, 0.25)):
     # create interpolation mesh
     mesh = create_interp_mesh(da)
 
