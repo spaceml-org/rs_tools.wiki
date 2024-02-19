@@ -23,6 +23,49 @@ lat_index, lon_index = get_nearest_latlon_index(ds, lat, lon)
     )
 ```
 
+***
+Plot a map where you highlight a country or region
+
+```Python
+
+        # Create the figure and axes with PlateCarree projection
+        ax_low = plt.axes(projection=ccrs.PlateCarree())
+
+        # Plot coastlines
+        ax_low.coastlines()
+
+        # Plot country boundaries for Brazil with thicker lines
+        brazil = cfeature.NaturalEarthFeature(
+            category='cultural',
+            name='admin_1_states_provinces_lines',
+            scale='50m',
+            facecolor='none',
+            edgecolor='white',  # Change the edge color to white
+            linewidth=0.5       # Increase the linewidth to make it thicker
+        )
+        ax_low.add_feature(brazil)
+
+        # Plot country boundaries for other countries with thinner lines
+        other_countries = cfeature.NaturalEarthFeature(
+            category='cultural',
+            name='admin_0_countries',
+            scale='50m',
+            facecolor='none',
+            edgecolor='white',    # Use grey color for other countries
+            linewidth=0.7        # Use thinner lines for other countries
+        )
+        ax_low.add_feature(other_countries)
+
+        # Plot your data on the map
+        data.isel(time=time).plot(ax=ax_low, transform=ccrs.PlateCarree(), vmin=vmin, vmax=vmax, cmap=cmap)
+
+        # Add gridlines and labels with grey color
+        gl = ax_low.gridlines(draw_labels=True, color='grey', linewidth=0.3)
+
+        # Show the plot
+        plt.show()
+
+```
 
 ## Libraries
 
