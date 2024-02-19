@@ -156,16 +156,6 @@ def validate_time(ds: xr.Dataset) -> xr.Dataset:
     return ds
 
 def validate_lon_coords(ds: xr.Dataset) -> xr.Dataset:
-    """Format lat and lon variables
-
-    Set units, ranges and names
-
-    Args:
-        ds: input data
-
-    Returns:
-        formatted data
-    """
     new_ds = ds.copy()
 
     new_ds["lon"] = transform_360_to_180(ds.lon)
