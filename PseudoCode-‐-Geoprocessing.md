@@ -4,6 +4,7 @@
 - Add lat/lon coordinates
 - Resample to Uniform Grid
 - Interpolate NANs
+- Validate
 
 ### Add CRS to xr.Dataset
 
@@ -130,5 +131,55 @@ def fillnan_gauss_seidel(da: xr.DataArray, variable: str):
         pyinterp.backends.xarray.Grid3D(da)
     )[1]
     return da
+
+```
+
+
+### Validation
+
+```python
+
+def transform_360_to_180(coord: np.ndarray) -> np.ndarray:
+    return (coord + 180) % 360 - 180
+
+def transform_180_to_90(coord: np.ndarray) -> np.ndarray:
+    return (coord + 90) % 180 - 90
+
+def transform_180_to_360(coord: np.ndarray) -> np.ndarray:
+    return coord % 360
+
+def transform_90_to_180(coord: np.ndarray) -> np.ndarray:
+    return coord % 180
+
+def validate_time(ds: xr.Dataset) -> xr.Dataset:
+    ds["time"] = pd.to_datetime(ds.time)
+    return ds
+
+def validate_lon_coords(ds: xr.Dataset) -> xr.Dataset:
+    """Format lat and lon variables
+
+    Set units, ranges and names
+
+    Args:
+        ds: input data
+
+    Returns:
+        formatted data
+    """
+    new_ds = ds.copy()
+
+    new_ds["lon"] = transform_360_to_180(ds.lon)
+    new_ds["lon"] = new_ds.lon.assign_attrs(
+        **{
+            **dict(
+                units="degrees_east",
+                standard_name="longitude",
+                long_name="Longitude",
+            ),
+            **ds.lon.attrs,
+        }
+    )
+
+    return new_ds
 
 ```
