@@ -34,12 +34,12 @@ def add_crs_goes16(ds: xr.Dataset) -> xr.Dataset:
 ```python
 
 def convert_x_y_to_lat_lon(crs: str, x: list[float], y: list[float]) -> tuple[float, float]:
-    transformer = pyproj.Transformer.from_crs(crs, "epsg:4326")
+    transformer = pyproj.Transformer.from_crs(crs, "epsg:4326", always_xy=True)
     lons, lats = transformer.transform(x, y)
     return lons, lats
 
 def convert_lat_lon_to_x_y(crs: str, lon: list[float], lat: list[float]) -> tuple[float, float]:
-    transformer = pyproj.Transformer.from_crs("epsg:4326", crs)
+    transformer = pyproj.Transformer.from_crs("epsg:4326", crs, always_xy=True)
     x, y = transformer.transform(lon, lat
     return x, y
 
