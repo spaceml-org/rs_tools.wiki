@@ -80,7 +80,17 @@ In addition to the full disk measurements, the rapid scan mode is performed over
 
 ### Naming Conventions
 
-MSG4-SEVI-MSG15-0100-NA-20211110081242.766000000Z-NA.nat
+> The MSG Level-1 data files are named according to the following naming conventions: MSG#-IIII-MSGXX-0100-NA-YYYYMMDDHHMMSS.ssssZ-NA.nat, for example _MSG4-SEVI-MSG15-0100-NA-20211110081242.766000000Z-NA.nat_.
+
+* #: Satellite number (e.g. 1 -> Meteosat-8, 2 -> Meteosat-9, etc.)
+* IIII: Instrument details (e.g. SEVI for SEVIRI)
+* XX-0100: likely referring to specific product or data types
+* NA: not locationally constrained
+* YYYYMMDD: Acquisition date
+* HHMMSS: Acquisition time
+* ssss: likely referring to sub-second acquisition time
+* Z: Zulu / UTC time zone
+* NA: not locationally constrained
 
 ### Measurement Frequencies
 
