@@ -86,13 +86,9 @@ Full disk images are measured every 15 mins.
 
 ### Day & Night Mode
 
-### Data Format
-
-The data is provided in .nat format. We recommend loading the data first with `satpy` and then converting it to `xarray`. Each file contains data of shape (3712, 3712).
-
 ## Working with Level-1 Data
 
-## Data Access
+## Data Format & Access
 
 SEVIRI data can be downloaded via EUMETSAT's Data Access portal. The following data products are available:
 
@@ -103,5 +99,7 @@ SEVIRI data can be downloaded via EUMETSAT's Data Access portal. The following d
 * EO:EUM:DAT:MSG:HRSEVIRI - High Rate SEVIRI Level 1.5 Image Data (0 degree position)
 * EO:EUM:DAT:MSG:HRSEVIRI-IODC - High Rate SEVIRI Level 1.5 Image Data (Indian Ocean)
 * EO:EUM:DAT:MSG:MSG15-RSS - Rapid Scan High Rate SEVIRI Level 1.5 Image Data
+
+The data is provided in .nat format. Each file contains data of shape (3712, 3712).
 
 ## Software Tools
