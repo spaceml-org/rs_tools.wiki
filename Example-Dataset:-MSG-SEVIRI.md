@@ -80,6 +80,8 @@ In addition to the full disk measurements, the rapid scan mode is performed over
 
 ### Naming Conventions
 
+MSG4-SEVI-MSG15-0100-NA-20211110081242.766000000Z-NA.nat
+
 ### Measurement Frequencies
 
 Full disk images are measured every 15 mins.
