@@ -88,6 +88,8 @@ Full disk images are measured every 15 mins.
 
 ### Data Format
 
+The data is provided in .nat format. We recommend loading the data first with `satpy` and then converting it to `xarray`.
+
 ## Data Access
 
 SEVIRI data can be downloaded via EUMETSAT's Data Access portal. The following data products are available:
