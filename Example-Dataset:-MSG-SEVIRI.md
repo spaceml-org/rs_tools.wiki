@@ -88,9 +88,9 @@ Full disk images are measured every 15 mins.
 
 ### Data Format
 
-The data is provided in .nat format. We recommend loading the data first with `satpy` and then converting it to `xarray`.
+The data is provided in .nat format. We recommend loading the data first with `satpy` and then converting it to `xarray`. Each file contains data of shape (3712, 3712).
 
-### Working with Level-1 Data
+## Working with Level-1 Data
 
 ## Data Access
 
