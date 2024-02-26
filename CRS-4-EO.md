@@ -15,6 +15,8 @@
 
 **Tasks**
 
+> This is inspired from [this issue](https://github.com/corteva/rioxarray/issues/209).
+
 * Swath Image to Curvilinear Grid
 * Curvilinear Grid to Rectilinear Grid
 * Rectilinear Grid to Curvilinear Grid
