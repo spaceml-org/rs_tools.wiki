@@ -22,3 +22,8 @@ This is a simple package but it requires the user to have a lot of meta informat
 * SatPy Reader - [SatPy](https://github.com/pytroll/satpy/blob/ef357a5423c960cf02602e83ac65b8bf32c1cc39/satpy/readers/modis_l1b.py#L4)
 * Example Reader with SatPy and manual file matching - [Example Script](https://github.com/pytroll/satpy/blob/ef357a5423c960cf02602e83ac65b8bf32c1cc39/satpy/readers/modis_l1b.py#L4)
 * Example Read and Resample Script - [Example](https://github.com/ghiggi/LatentMODIS/blob/14322e80f75822a0ab115244aba54cfe5b3c99a9/1b_remap_MYD021km_L1B.py)
+
+
+**Normalization**
+
+* Example with notes on bad bands - [Example](https://github.com/ghiggi/LatentMODIS/blob/main/latentpy/preprocessing.py#L31)
