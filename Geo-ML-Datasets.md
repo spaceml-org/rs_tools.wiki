@@ -12,7 +12,7 @@
 
 These are datasets which are geoscience oriented. In many cases, this means datasets which keep track of data and meta-data.
 
-- TorchGeo
+- TorchGeo - [Quickie Tutorial](https://github.com/AMergy/intro2torchgeo/blob/main/notebooks/1_data_exploration.ipynb)
 - Raster-Vision
 
 ### Non-GeoDatasets
