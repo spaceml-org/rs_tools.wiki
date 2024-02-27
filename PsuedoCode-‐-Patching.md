@@ -1,5 +1,9 @@
 Recall the *general* pipeline process for EO data: patching. Patching is when we take a subset of a fixed size from a larger scene or AOI.  In general, there are two ways to do the patching process. 1) you can pre-patch your data and then save it to a file or 2) you can patch on the fly using a custom dataset.
 
+**Sources**
+
+* SatClip Example for Random Clean Patches - [SatClip](https://github.com/microsoft/satclip/blob/main/scripts/download_s2.py)
+
 
 ##  **Option I**: *Pre-Patching*
 
