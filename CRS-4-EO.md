@@ -1,5 +1,24 @@
 
+**Conceptual**
 
+We need an invertible transformation between the projection and the lat-lon coordinates.
+- Lat-Lon -> Forward Transformation -> Projection
+- Projection -> Inverse Transformation -> Lat-Lon
+
+Fortunately for us, these invertible transformations are typically very simple, i.e., Affine Transformations.
+
+To go from one projection A to another projection B need 2 transformations:
+* Invertible Transform I
+* Invertible Transform II
+
+This is basically akin to having a common space which are the lat-lon coords to act as a bridge/liason between different projections.
+
+Direction A to B:
+- A -> T1 Inverse -> Lat-Lon
+- Lat-Lon -> T2 Forward -> B
+
+
+***
 
 **Examples**
 
