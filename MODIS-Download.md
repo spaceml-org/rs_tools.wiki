@@ -19,4 +19,6 @@ This is a simple package but it requires the user to have a lot of meta informat
 
 **SatPy**
 
-* Example Reader with SatPy - [Example Script](https://github.com/pytroll/satpy/blob/ef357a5423c960cf02602e83ac65b8bf32c1cc39/satpy/readers/modis_l1b.py#L4)
+* SatPy Reader - [SatPy](https://github.com/pytroll/satpy/blob/ef357a5423c960cf02602e83ac65b8bf32c1cc39/satpy/readers/modis_l1b.py#L4)
+* Example Reader with SatPy and manual file matching - [Example Script](https://github.com/pytroll/satpy/blob/ef357a5423c960cf02602e83ac65b8bf32c1cc39/satpy/readers/modis_l1b.py#L4)
+* 
