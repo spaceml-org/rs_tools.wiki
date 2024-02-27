@@ -9,6 +9,7 @@
 * Georeference Image - [georeader](https://github.com/spaceml-org/georeader/blob/main/georeader/griddata.py#L184)
 * pyresample quickie tutorial - [Pyresample](https://github.com/mitkin/pytroll-demo/blob/94d91c1e2e1581bf2cecd1b8316ec15a62e1ad48/notebooks/Pyresample.ipynb)
 * SatPy, Resample and Zarr bulk save tutorial - [Example](https://github.com/ghiggi/LatentMODIS/blob/14322e80f75822a0ab115244aba54cfe5b3c99a9/1b_remap_MYD021km_L1B.py)
+* BBox Utils (coords, shapely, arrays, initialization) - [Examples](https://github.com/ghiggi/LatentMODIS/blob/main/latentpy/utils_crs.py#L11)
 
 **Utilities**
 
