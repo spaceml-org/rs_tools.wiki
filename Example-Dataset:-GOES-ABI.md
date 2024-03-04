@@ -34,6 +34,12 @@ Space environment:
 
 ### Processing Levels
 
+* Level-0: Raw instrument measurements
+* Level-1A: Scans of raw radiances in counts
+* Level-1B: Calibrated and geolocated radiances
+* Level-2: Derived geophysical variables
+* Level-3: Geophysical variables mapped on uniform space-time grid
+
 ### Level 1b: Spectral Bands & Resolution
 
 <img width="617" alt="GOES-ABI-bands" src="https://github.com/spaceml-org/rs_tools/assets/33373979/93d673d1-2eca-4a4b-84a9-d9135e7d0dd7">
