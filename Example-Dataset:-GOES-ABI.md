@@ -66,7 +66,7 @@ where:
 - Creation Date & Time = File Creation Date & Time
 - FE = File Extension
 
-### Working with Level-1B Data
+## Working with Level-1B Data
 
 GOES/ABI radiances are provided in $W/m^2/\micro m/sr$.
 
