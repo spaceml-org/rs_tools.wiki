@@ -5,14 +5,14 @@ Below are some notes on NASA's Terra and Aqua satellites, specifically focussing
 > The [Terra](https://terra.nasa.gov/) and [Aqua](https://aqua.nasa.gov/) satellites, launched in 1999 and 2002 respectively, are cornerstones in NASA's Earth Observation Program, and have collected invaluable measurements of Earth's land, oceans, cryosphere and atmosphere over the last two decades. 
 > Both satellites follow a near-polar, Sun-synchronous orbit, i.e. they pass over the same point on Earth at the same time each day. Terra orbits the Earth as part of the Morning Train, while Aqua is part of the [Afternoon Train](https://en.wikipedia.org/wiki/A-train_(satellite_constellation)) of satellites. Both satellites image the same part of Earth approximately 3 hours apart, and together provide global coverage every 1 - 2 days. The orbit repeat cycle for each satellite is 16 days.
 
-### Terra Instruments:
+### Terra Instruments
 * [Advanced Spaceborne Thermal Emission and Reflection Radiometer](https://terra.nasa.gov/about/terra-instruments/aster) (ASTER)
 * [Clouds and the Earth’s Radiant Energy System](https://terra.nasa.gov/about/terra-instruments/ceres) (CERES)
 * [Multi-angle Imaging SpectroRadiometer](https://terra.nasa.gov/about/terra-instruments/misr) (MISR)
 * [Moderate Resolution Imaging Spectrometer](https://terra.nasa.gov/about/terra-instruments/modis) (MODIS)
 * [Measurement of Pollution in the Troposphere](https://terra.nasa.gov/about/terra-instruments/mopitt) (MOPITT)
 
-### Aqua Instruments:
+### Aqua Instruments
 * [Atmospheric Infrared Sounder](https://aqua.nasa.gov/content/airs) (AIRS)
 * [Advanced Microwave Sounding Unit ](https://aqua.nasa.gov/content/amsu) (AMS-U)
 * [Humidity Sounder for Brazil](https://aqua.nasa.gov/content/hsb) (HSB)
