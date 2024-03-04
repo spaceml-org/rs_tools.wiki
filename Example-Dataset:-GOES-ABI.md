@@ -17,6 +17,7 @@ Below are some notes on NOAA's GOES satellites, specifically focussing on the [A
 - Longitude central point: -136.9
 
 ## [GOES Instruments](https://www.goes-r.gov/spacesegment/instruments.html)
+
 Earth-facing:
 - Advanced Baseline Imager (ABI)
 - Geostationary Lightning Mapper (GLM)]
@@ -28,7 +29,6 @@ Sun-facing:
 Space environment:
 - Magnetometer (MAG)
 - Space Environment In-Situ Suite (SEISS)
-
 
 ## ABI Data
 ### Level 1b: Spectral Bands and Resolution
@@ -44,7 +44,7 @@ The [clear sky mask algorithm](https://www.star.nesdis.noaa.gov/goesr/documents/
 
 ACM data is provided at the native 2km resolution on the ABI fixed grid for full disk, CONUS, and mesoscale coverage regions, at the same temporal resolution as ABI L1b data.
 
-## Naming Convention
+### Naming Convention
 GOES ABI Level 1b and 2 data are named according to the following [naming conventions](https://cimss.ssec.wisc.edu/goes/ABI_File_Naming_Conventions.pdf):
 
 \<SE\>\_\<DSN\>\_\<PID\>\_\<Obs Start Date & Time\>\_\<Obs End Date & Time\>\_\<Creation Date & Time\>.\<FE\>
