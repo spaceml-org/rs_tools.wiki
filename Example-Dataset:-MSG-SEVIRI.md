@@ -100,6 +100,8 @@ Full disk images are measured every 15 mins.
 
 ## Working with Level-1 Data
 
+MSG/SEVIRI radiances are provided in $mW/m^2/sr/cm^{-1}$, i.e. the data is normalised to wavenumbers.
+
 ## Data Format & Access
 
 SEVIRI data can be downloaded via EUMETSAT's Data Access portal. The following data products are available:
