@@ -80,6 +80,18 @@ Note that the data is provided in "scaled integers" and does not yet include uni
 
 In addition to the science data, geolocation information is provided for each granule. Note that the size of the latitude/longitude coordinates (406, 271) does not match the size of the data (2030, 1354). This is because geolocation data is only provided for a subset of the pixels. To match the geolocation data to the size of the data, the provided latitude/longitude coordinates can be interpolated.
 
+## Level 2: Cloud Mask (35_L2)
+
+The [MODIS Cloud Mask product](https://atmosphere-imager.gsfc.nasa.gov/products/cloud-mask) is a Level 2 product generated at 1-km and 250-m (at nadir) spatial resolutions from MODIS visible, near-infrared and infrared bands to automatically assign one of 4 classes to each pixel:
+
+- cloudy
+- probably cloudy
+- probably clear
+- clear
+
+There are two MODIS Cloud Mask data product files: MOD35_L2 (for Terra satellite) and MYD35_L2 (for Aqua satellite).
+
+
 ## Data Format & Access
 
 MODIS data is provided in the [.hdf file format](https://asdc.larc.nasa.gov/documents/tools/hdf.pdf).
