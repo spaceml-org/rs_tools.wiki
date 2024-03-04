@@ -98,6 +98,16 @@ Full disk images are measured every 15 mins.
 
 ### Day & Night Mode
 
+### Cloud Mask
+
+Cloud masks are provided (e.g. as data product EO:EUM:DAT:MSG:CLM), and contain 4 types of pixel classifications:
+* 0 = clear sky over land
+* 1 = clear sky over water
+* 2 = clouds
+* 3 = not processed
+
+![40c4488a-b6ea-4904-9d32-ea77992538e5](https://github.com/spaceml-org/rs_tools/assets/32869829/74f606bd-53cb-48cf-ad3a-88ceb37e8158)
+
 ## Working with Level-1 Data
 
 MSG/SEVIRI radiances are provided in $mW/m^2/sr/cm^{-1}$, i.e. the data is normalised to wavenumbers. In order to convert the data to $W/m^2/sr/um$, the data needs to be multiplied by $10$; $mW = 10^{-3} W$, $cm^{-1} = 10^4 {um}$.
