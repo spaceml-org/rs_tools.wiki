@@ -39,7 +39,7 @@ Space environment:
 * Level-2: Derived geophysical variables
 * Level-3: Geophysical variables mapped on uniform space-time grid
 
-### Level 1b: Spectral Bands & Resolution
+### Level-1B: Spectral Bands & Resolution
 
 <img width="617" alt="GOES-ABI-bands" src="https://github.com/spaceml-org/rs_tools/assets/33373979/93d673d1-2eca-4a4b-84a9-d9135e7d0dd7">
 
@@ -65,6 +65,10 @@ where:
 - Obs End Date & Time = Observation Period End Date & Time
 - Creation Date & Time = File Creation Date & Time
 - FE = File Extension
+
+### Working with Level-1B Data
+
+GOES/ABI radiances are provided in $W/m^2/\micro m/sr$.
 
 ## Data Format & Access
 GOES Data can be explored in the following buckets:
