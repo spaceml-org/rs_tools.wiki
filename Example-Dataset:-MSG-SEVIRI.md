@@ -100,7 +100,7 @@ Full disk images are measured every 15 mins.
 
 ## Working with Level-1 Data
 
-MSG/SEVIRI radiances are provided in $mW/m^2/sr/cm^{-1}$, i.e. the data is normalised to wavenumbers.
+MSG/SEVIRI radiances are provided in $mW/m^2/sr/cm^{-1}$, i.e. the data is normalised to wavenumbers. In order to convert the data to $W/m^2/sr/um$, the data needs to be multiplied by $10$ ($mW = 10^{-3}W$, $cm^{-1} = 10^4 {um}$.
 
 ## Data Format & Access
 
