@@ -35,7 +35,6 @@ Space environment:
 ### Processing Levels
 
 * Level-0: Raw instrument measurements
-* Level-1A: Scans of raw radiances in counts
 * Level-1B: Calibrated and geolocated radiances
 * Level-2: Derived geophysical variables
 * Level-3: Geophysical variables mapped on uniform space-time grid
