@@ -44,7 +44,7 @@ The [clear sky mask algorithm](https://www.star.nesdis.noaa.gov/goesr/documents/
 
 ACM data is provided at the native 2km resolution on the ABI fixed grid for full disk, CONUS, and mesoscale coverage regions, at the same temporal resolution as ABI L1b data.
 
-### Naming Convention
+### Naming Conventions
 GOES ABI Level 1b and 2 data are named according to the following [naming conventions](https://cimss.ssec.wisc.edu/goes/ABI_File_Naming_Conventions.pdf):
 
 \<SE\>\_\<DSN\>\_\<PID\>\_\<Obs Start Date & Time\>\_\<Obs End Date & Time\>\_\<Creation Date & Time\>.\<FE\>
@@ -58,7 +58,7 @@ where:
 - Creation Date & Time = File Creation Date & Time
 - FE = File Extension
 
-## Data
+## Data Format & Access
 GOES Data can be explored in the following buckets:
 
 AWS:
