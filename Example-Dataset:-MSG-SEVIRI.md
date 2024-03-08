@@ -74,9 +74,8 @@ In addition to the full disk measurements, the rapid scan mode is performed over
 
 ### Processing Levels
 
-* Level-0: raw instrument measurements
-* Level-1:
-* Level-1.5: geolocated and radiometrically pre-processed image data, ready for further processing. Spacecraft specific effects have been removed. More information about Level-1.5 data can be found in the [technical user guide](https://www-cdn.eumetsat.int/files/2020-05/pdf_ten_05105_msg_img_data.pdf).
+* Level-0: Raw instrument measurements.
+* Level-1.5: Geolocated and radiometrically pre-processed image data, ready for further processing. Spacecraft specific effects have been removed. More information about Level-1.5 data can be found in the [technical user guide](https://www-cdn.eumetsat.int/files/2020-05/pdf_ten_05105_msg_img_data.pdf).
 
 ### Naming Conventions
 
