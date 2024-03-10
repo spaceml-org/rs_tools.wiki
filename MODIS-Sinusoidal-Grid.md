@@ -4,7 +4,9 @@ This MODIS data uses a sinusoidal grid which stores the files using a naming con
 
 **Sample Code**
 
-[Source](https://github.com/wmo-raf/data-ingestion-auto/blob/main/ingest/modis/pymodis.py#L14)
+
+* [Source](https://github.com/wmo-raf/data-ingestion-auto/blob/main/ingest/modis/pymodis.py#L14)
+* [More Functions](https://github.com/arthur-e/pyl4c/blob/master/pyl4c/lib/modis.py)
 
 ```Python
 
