@@ -68,7 +68,7 @@ where:
 
 ## Working with Level-1B Data
 
-GOES/ABI radiances are provided in $mW/m^2/sr/cm^{-1}$, i.e. the data is normalised to wavenumbers. In order to convert the data to $W/m^2/sr/um$, the data needs to be multiplied by $10$; $mW = 10^{-3} W$, $cm^{-1} = 10^4 {um}$.
+GOES/ABI radiances are provided in $mW/m^2/sr/cm^{-1}$, i.e. the data is normalised to wavenumbers. In order to convert the data to $W/m^2/sr/um$, the data needs to be multiplied by $10^{-7}$; $mW = 10^{-3} W$, $cm^{-1} = 10^4 {um}$.
 
 ## Data Format & Access
 GOES Data can be explored in the following buckets:
