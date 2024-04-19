@@ -8,7 +8,6 @@
 ### References
 
 ### Documentation
-## Documentation
 We provide tool documentation, including installation and data translation instructions. The documentation is available here: (in progress)
 
 [![Documentation Status](https://readthedocs.org/projects/iti-documentation/badge/?version=latest)](https://iti-documentation.readthedocs.io/en/latest/?badge=latest)
