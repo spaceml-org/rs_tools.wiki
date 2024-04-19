@@ -7,6 +7,12 @@
 
 ### References
 
+### Documentation
+## Documentation
+We provide tool documentation, including installation and data translation instructions. The documentation is available here: (in progress)
+
+[![Documentation Status](https://readthedocs.org/projects/iti-documentation/badge/?version=latest)](https://iti-documentation.readthedocs.io/en/latest/?badge=latest)
+
 ### Psuedo-Code
 
 We have a number of pseudocode snippets. These are included to help us outline our desired API. In addition, they will server as helpers for users to understand the workflow we propose.
