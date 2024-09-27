@@ -44,11 +44,7 @@ Space environment:
 <img width="617" alt="GOES-ABI-bands" src="https://github.com/spaceml-org/rs_tools/assets/33373979/93d673d1-2eca-4a4b-84a9-d9135e7d0dd7">
 
 ### Level 2: Clear Sky Mask (ACM)
-The [clear sky mask algorithm](https://www.star.nesdis.noaa.gov/goesr/documents/ATBDs/Enterprise/ATBD_Enterprise_Cloud_Mask_v1.2_2020_10_01.pdf) uses the GOES ABI visible, near-infrared and infrared bands to automatically assign one of the following 4 classes to each pixel:
-- cloudy
-- probably cloudy
-- probably clear
-- clear
+The [clear sky mask product](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01503) uses the GOES ABI visible, near-infrared and infrared bands to create a binary cloud mask where each pixel is either *cloudy* or *clear*.
 
 ACM data is provided at the native 2km resolution on the ABI fixed grid for full disk, CONUS, and mesoscale coverage regions, at the same temporal resolution as ABI L1b data.
 
