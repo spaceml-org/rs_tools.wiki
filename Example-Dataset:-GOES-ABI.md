@@ -43,6 +43,15 @@ Space environment:
 
 <img width="617" alt="GOES-ABI-bands" src="https://github.com/spaceml-org/rs_tools/assets/33373979/93d673d1-2eca-4a4b-84a9-d9135e7d0dd7">
 
+### Level-1B: Data Quality Flag
+
+The Data Quality Flag (DQF) is provided with each radiance file, and shows the following values:
+* 0 --> Good pixel quality
+* 1 --> Conditionally usable pixel quality
+* 2 --> Out of range pixel quality
+* 3 --> No value pixel quality
+* 4 --> Focal Plane Temperature Threshold Exceeded
+
 ### Level 2: Clear Sky Mask (ACM)
 The [clear sky mask product](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01503) uses the GOES ABI visible, near-infrared and infrared bands to create a binary cloud mask where each pixel is either *cloudy* or *clear*.
 
