@@ -64,8 +64,8 @@ where:
 
 ### Level 1b Radiances
 
-| Product Code | Product Name | Description |
-|--------------|--------------|-------------|
+| Product Code | Product Name | Description | Notes | 
+|--------------|--------------|-------------|-------------|
 | ABI-L1b-RadC | ABI Level 1b Radiances CONUS | Calibrated, geolocated radiance data for CONUS domain |
 | ABI-L1b-RadC-Reproc | ABI Level 1b Radiances CONUS Reprocessed | Reprocessed calibrated radiance data for CONUS domain |
 | ABI-L1b-RadF | ABI Level 1b Radiances Full Disk | Calibrated, geolocated radiance data for full disk |
@@ -76,13 +76,13 @@ where:
 
 ### Level 2 Cloud Products
 
-| Product Code | Product Name | Description |
-|--------------|--------------|-------------|
-| ABI-L2-ACHA2KMC | ABI Cloud Height Algorithm 2km CONUS | Cloud top height, temperature, and pressure at 2km resolution over CONUS |
-| ABI-L2-ACHA2KMF | ABI Cloud Height Algorithm 2km Full Disk | Cloud top height, temperature, and pressure at 2km resolution over full disk |
-| ABI-L2-ACHA2KMM | ABI Cloud Height Algorithm 2km Mesoscale | Cloud top height, temperature, and pressure at 2km resolution over mesoscale |
+| Product Code | Product Name | Description | Notes | 
+|--------------|--------------|-------------|-------------|
+| ABI-L2-ACHA2KMC | ABI Cloud Height Algorithm 2km CONUS | Cloud top height, temperature, and pressure at 2km resolution over CONUS | Available on AWS from mid October 2024, after launch of GOES-19. |
+| ABI-L2-ACHA2KMF | ABI Cloud Height Algorithm 2km Full Disk | Cloud top height, temperature, and pressure at 2km resolution over full disk | Available on AWS from mid October 2024, after launch of GOES-19. |
+| ABI-L2-ACHA2KMM | ABI Cloud Height Algorithm 2km Mesoscale | Cloud top height, temperature, and pressure at 2km resolution over mesoscale | Available on AWS from mid October 2024, after launch of GOES-19. |
 | ABI-L2-ACHAC | ABI Cloud Height Algorithm CONUS | Cloud top height, temperature, and pressure over CONUS |
-| ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height, temperature, and pressure over full disk. 10 km resolution at nadir. |
+| ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height, temperature, and pressure over full disk | 10 km resolution at nadir. |
 | ABI-L2-ACHAM | ABI Cloud Height Algorithm Mesoscale | Cloud top height, temperature, and pressure over mesoscale |
 | ABI-L2-ACHP2KMC | ABI Cloud Height Algorithm Phase 2km CONUS | Cloud phase identification at 2km resolution over CONUS |
 | ABI-L2-ACHP2KMF | ABI Cloud Height Algorithm Phase 2km Full Disk | Cloud phase identification at 2km resolution over full disk |
