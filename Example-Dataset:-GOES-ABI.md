@@ -30,7 +30,7 @@ Space environment:
 - Magnetometer (MAG)
 - Space Environment In-Situ Suite (SEISS)
 
-## ABI Data
+## GOES ABI Data Products
 
 ### Processing Levels
 
@@ -39,20 +39,164 @@ Space environment:
 * Level-2: Derived geophysical variables
 * Level-3: Geophysical variables mapped on uniform space-time grid
 
-### ABI Data Products
+### Product Naming Convention
 
-- ABI-L1b-RadC
-- ABI-L1b-RadC-Reproc
-- ABI-L1b-RadF
-- ABI-L1b-RadF-Reproc
-', 'ABI-L1b-RadM', 'ABI-L2-ACHA2KMC', 'ABI-L2-ACHA2KMF', 'ABI-L2-ACHA2KMM', 'ABI-L2-ACHAC', 'ABI-L2-ACHAF', 'ABI-L2-ACHAM', 'ABI-L2-ACHP2KMC', 'ABI-L2-ACHP2KMF', 'ABI-L2-ACHP2KMM', 'ABI-L2-ACHTF', 'ABI-L2-ACHTM', 'ABI-L2-ACMC', 'ABI-L2-ACMF', 'ABI-L2-ACMM', 'ABI-L2-ACTPC', 'ABI-L2-ACTPF', 'ABI-L2-ACTPM', 'ABI-L2-ADPC', 'ABI-L2-ADPF', 'ABI-L2-ADPM', 'ABI-L2-AICEF', 'ABI-L2-AITAF', 'ABI-L2-AODC', 'ABI-L2-AODF', 'ABI-L2-BRFC', 'ABI-L2-BRFF', 'ABI-L2-BRFM', 'ABI-L2-CCLC', 'ABI-L2-CCLF', 'ABI-L2-CCLM', 'ABI-L2-CMIPC', 'ABI-L2-CMIPF', 'ABI-L2-CMIPM', 'ABI-L2-COD2KMF', 'ABI-L2-CODC', 'ABI-L2-CODF', 'ABI-L2-CPSC', 'ABI-L2-CPSF', 'ABI-L2-CPSM', 'ABI-L2-CTPC', 'ABI-L2-CTPF', 'ABI-L2-DMWC', 'ABI-L2-DMWF', 'ABI-L2-DMWM', 'ABI-L2-DMWVC', 'ABI-L2-DMWVF', 'ABI-L2-DMWVM', 'ABI-L2-DSIC', 'ABI-L2-DSIF', 'ABI-L2-DSIM', 'ABI-L2-DSRC', 'ABI-L2-DSRF', 'ABI-L2-DSRM', 'ABI-L2-FDCC', 'ABI-L2-FDCF', 'ABI-L2-FDCM', 'ABI-L2-FSCC', 'ABI-L2-FSCF', 'ABI-L2-FSCM', 'ABI-L2-LSAC', 'ABI-L2-LSAF', 'ABI-L2-LSAM', 'ABI-L2-LST2KMF', 'ABI-L2-LSTC', 'ABI-L2-LSTF', 'ABI-L2-LSTM', 'ABI-L2-LVMPC', 'ABI-L2-LVMPF', 'ABI-L2-LVMPM', 'ABI-L2-LVTPC', 'ABI-L2-LVTPF', 'ABI-L2-LVTPM', 'ABI-L2-MCMIPC', 'ABI-L2-MCMIPF', 'ABI-L2-MCMIPM', 'ABI-L2-RRQPEF', 'ABI-L2-RSRC', 'ABI-L2-RSRF', 'ABI-L2-SSTF', 'ABI-L2-TPWC', 'ABI-L2-TPWF', 'ABI-L2-TPWM', 'ABI-L2-VAAF']
+- **C** = CONUS (Continental United States)
+- **F** = Full Disk (Hemisphere) 
+- **M** = Mesoscale (M1 or M2 domains)
+- **2KM** = 2-kilometer resolution products
+- **Reproc** = Reprocessed data
 
+Data files are named according to the following [naming conventions](https://cimss.ssec.wisc.edu/goes/ABI_File_Naming_Conventions.pdf):
 
-### Level-1B: Spectral Bands & Resolution
+\<SE\>\_\<DSN\>\_\<PID\>\_\<Obs Start Date & Time\>\_\<Obs End Date & Time\>\_\<Creation Date & Time\>.\<FE\>
+
+where:
+- SE = System Environment
+- DSN = Data Short Name
+- PID = Platform Identifier
+- Obs Start Date & Time = Observation Period Start Date & Time
+- Obs End Date & Time = Observation Period End Date & Time
+- Creation Date & Time = File Creation Date & Time
+- FE = File Extension
+
+---
+
+### Level 1b Products (Radiances)
+
+| Product Code | Product Name | Description |
+|--------------|--------------|-------------|
+| ABI-L1b-RadC | ABI Level 1b Radiances CONUS | Calibrated, geolocated radiance data for CONUS domain |
+| ABI-L1b-RadC-Reproc | ABI Level 1b Radiances CONUS Reprocessed | Reprocessed calibrated radiance data for CONUS domain |
+| ABI-L1b-RadF | ABI Level 1b Radiances Full Disk | Calibrated, geolocated radiance data for full disk |
+| ABI-L1b-RadF-Reproc | ABI Level 1b Radiances Full Disk Reprocessed | Reprocessed calibrated radiance data for full disk |
+| ABI-L1b-RadM | ABI Level 1b Radiances Mesoscale | Calibrated, geolocated radiance data for mesoscale domains |
+
+---
+
+### Level 2 Cloud Products
+
+| Product Code | Product Name | Description |
+|--------------|--------------|-------------|
+| ABI-L2-ACHA2KMC | ABI Cloud Height Algorithm 2km CONUS | Cloud top height, temperature, and pressure at 2km resolution over CONUS |
+| ABI-L2-ACHA2KMF | ABI Cloud Height Algorithm 2km Full Disk | Cloud top height, temperature, and pressure at 2km resolution over full disk |
+| ABI-L2-ACHA2KMM | ABI Cloud Height Algorithm 2km Mesoscale | Cloud top height, temperature, and pressure at 2km resolution over mesoscale |
+| ABI-L2-ACHAC | ABI Cloud Height Algorithm CONUS | Cloud top height, temperature, and pressure over CONUS |
+| ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height, temperature, and pressure over full disk |
+| ABI-L2-ACHAM | ABI Cloud Height Algorithm Mesoscale | Cloud top height, temperature, and pressure over mesoscale |
+| ABI-L2-ACHP2KMC | ABI Cloud Height Algorithm Phase 2km CONUS | Cloud phase identification at 2km resolution over CONUS |
+| ABI-L2-ACHP2KMF | ABI Cloud Height Algorithm Phase 2km Full Disk | Cloud phase identification at 2km resolution over full disk |
+| ABI-L2-ACHP2KMM | ABI Cloud Height Algorithm Phase 2km Mesoscale | Cloud phase identification at 2km resolution over mesoscale |
+| ABI-L2-ACHTF | ABI Cloud Height Algorithm Temperature Full Disk | Cloud top temperature over full disk |
+| ABI-L2-ACHTM | ABI Cloud Height Algorithm Temperature Mesoscale | Cloud top temperature over mesoscale |
+| ABI-L2-ACMC | ABI Clear Sky Mask CONUS | Clear sky mask identifying cloud-free pixels over CONUS |
+| ABI-L2-ACMF | ABI Clear Sky Mask Full Disk | Clear sky mask identifying cloud-free pixels over full disk |
+| ABI-L2-ACMM | ABI Clear Sky Mask Mesoscale | Clear sky mask identifying cloud-free pixels over mesoscale |
+| ABI-L2-ACTPC | ABI Cloud Top Phase CONUS | Cloud phase (ice/water/mixed) identification over CONUS |
+| ABI-L2-ACTPF | ABI Cloud Top Phase Full Disk | Cloud phase (ice/water/mixed) identification over full disk |
+| ABI-L2-ACTPM | ABI Cloud Top Phase Mesoscale | Cloud phase (ice/water/mixed) identification over mesoscale |
+| ABI-L2-CCLC | ABI Cloud Cover Layers CONUS | Multi-layer cloud detection over CONUS |
+| ABI-L2-CCLF | ABI Cloud Cover Layers Full Disk | Multi-layer cloud detection over full disk |
+| ABI-L2-CCLM | ABI Cloud Cover Layers Mesoscale | Multi-layer cloud detection over mesoscale |
+| ABI-L2-COD2KMF | ABI Cloud Optical Depth 2km Full Disk | Cloud optical depth at 2km resolution over full disk |
+| ABI-L2-CODC | ABI Cloud Optical Depth CONUS | Cloud optical depth over CONUS |
+| ABI-L2-CODF | ABI Cloud Optical Depth Full Disk | Cloud optical depth over full disk |
+| ABI-L2-CPSC | ABI Cloud Particle Size CONUS | Cloud particle effective radius over CONUS |
+| ABI-L2-CPSF | ABI Cloud Particle Size Full Disk | Cloud particle effective radius over full disk |
+| ABI-L2-CPSM | ABI Cloud Particle Size Mesoscale | Cloud particle effective radius over mesoscale |
+| ABI-L2-CTPC | ABI Cloud Top Pressure CONUS | Cloud top pressure over CONUS |
+| ABI-L2-CTPF | ABI Cloud Top Pressure Full Disk | Cloud top pressure over full disk |
+
+---
+
+### Level 2 Imagery Products
+
+| Product Code | Product Name | Description |
+|--------------|--------------|-------------|
+| ABI-L2-CMIPC | ABI Cloud and Moisture Imagery CONUS | Single-band cloud and moisture imagery over CONUS |
+| ABI-L2-CMIPF | ABI Cloud and Moisture Imagery Full Disk | Single-band cloud and moisture imagery over full disk |
+| ABI-L2-CMIPM | ABI Cloud and Moisture Imagery Mesoscale | Single-band cloud and moisture imagery over mesoscale |
+| ABI-L2-MCMIPC | ABI Multi-band Cloud and Moisture Imagery CONUS | Multi-band cloud and moisture imagery over CONUS |
+| ABI-L2-MCMIPF | ABI Multi-band Cloud and Moisture Imagery Full Disk | Multi-band cloud and moisture imagery over full disk |
+| ABI-L2-MCMIPM | ABI Multi-band Cloud and Moisture Imagery Mesoscale | Multi-band cloud and moisture imagery over mesoscale |
+
+---
+
+### Level 2 Atmospheric Products
+
+| Product Code | Product Name | Description |
+|--------------|--------------|-------------|
+| ABI-L2-ADPC | ABI Aerosol Detection CONUS | Aerosol detection and properties over CONUS |
+| ABI-L2-ADPF | ABI Aerosol Detection Full Disk | Aerosol detection and properties over full disk |
+| ABI-L2-ADPM | ABI Aerosol Detection Mesoscale | Aerosol detection and properties over mesoscale |
+| ABI-L2-AODC | ABI Aerosol Optical Depth CONUS | Aerosol optical depth at 550nm over CONUS |
+| ABI-L2-AODF | ABI Aerosol Optical Depth Full Disk | Aerosol optical depth at 550nm over full disk |
+| ABI-L2-DMWC | ABI Derived Motion Winds CONUS | Atmospheric motion vectors over CONUS |
+| ABI-L2-DMWF | ABI Derived Motion Winds Full Disk | Atmospheric motion vectors over full disk |
+| ABI-L2-DMWM | ABI Derived Motion Winds Mesoscale | Atmospheric motion vectors over mesoscale |
+| ABI-L2-DMWVC | ABI Derived Motion Winds Vapor CONUS | Water vapor-derived motion vectors over CONUS |
+| ABI-L2-DMWVF | ABI Derived Motion Winds Vapor Full Disk | Water vapor-derived motion vectors over full disk |
+| ABI-L2-DMWVM | ABI Derived Motion Winds Vapor Mesoscale | Water vapor-derived motion vectors over mesoscale |
+| ABI-L2-LVMPC | ABI Legacy Vertical Moisture Profile CONUS | Atmospheric moisture profile over CONUS |
+| ABI-L2-LVMPF | ABI Legacy Vertical Moisture Profile Full Disk | Atmospheric moisture profile over full disk |
+| ABI-L2-LVMPM | ABI Legacy Vertical Moisture Profile Mesoscale | Atmospheric moisture profile over mesoscale |
+| ABI-L2-LVTPC | ABI Legacy Vertical Temperature Profile CONUS | Atmospheric temperature profile over CONUS |
+| ABI-L2-LVTPF | ABI Legacy Vertical Temperature Profile Full Disk | Atmospheric temperature profile over full disk |
+| ABI-L2-LVTPM | ABI Legacy Vertical Temperature Profile Mesoscale | Atmospheric temperature profile over mesoscale |
+| ABI-L2-RRQPEF | ABI Rainfall Rate Full Disk | Quantitative precipitation estimation over full disk |
+| ABI-L2-TPWC | ABI Total Precipitable Water CONUS | Total precipitable water over CONUS |
+| ABI-L2-TPWF | ABI Total Precipitable Water Full Disk | Total precipitable water over full disk |
+| ABI-L2-TPWM | ABI Total Precipitable Water Mesoscale | Total precipitable water over mesoscale |
+| ABI-L2-VAAF | ABI Volcanic Ash Detection Full Disk | Volcanic ash detection and height over full disk |
+
+---
+
+### Level 2 Surface Products
+
+| Product Code | Product Name | Description |
+|--------------|--------------|-------------|
+| ABI-L2-BRFC | ABI Land Surface Bidirectional Reflectance CONUS | Land surface bidirectional reflectance factor over CONUS |
+| ABI-L2-BRFF | ABI Land Surface Bidirectional Reflectance Full Disk | Land surface bidirectional reflectance factor over full disk |
+| ABI-L2-BRFM | ABI Land Surface Bidirectional Reflectance Mesoscale | Land surface bidirectional reflectance factor over mesoscale |
+| ABI-L2-DSIC | ABI Derived Stability Indices CONUS | Atmospheric stability indices over CONUS |
+| ABI-L2-DSIF | ABI Derived Stability Indices Full Disk | Atmospheric stability indices over full disk |
+| ABI-L2-DSIM | ABI Derived Stability Indices Mesoscale | Atmospheric stability indices over mesoscale |
+| ABI-L2-DSRC | ABI Downward Shortwave Radiation CONUS | Surface downward shortwave radiation over CONUS |
+| ABI-L2-DSRF | ABI Downward Shortwave Radiation Full Disk | Surface downward shortwave radiation over full disk |
+| ABI-L2-DSRM | ABI Downward Shortwave Radiation Mesoscale | Surface downward shortwave radiation over mesoscale |
+| ABI-L2-FDCC | ABI Fire Detection and Characterization CONUS | Fire/hot spot detection over CONUS |
+| ABI-L2-FDCF | ABI Fire Detection and Characterization Full Disk | Fire/hot spot detection over full disk |
+| ABI-L2-FDCM | ABI Fire Detection and Characterization Mesoscale | Fire/hot spot detection over mesoscale |
+| ABI-L2-FSCC | ABI Fractional Snow Cover CONUS | Fractional snow cover over CONUS |
+| ABI-L2-FSCF | ABI Fractional Snow Cover Full Disk | Fractional snow cover over full disk |
+| ABI-L2-FSCM | ABI Fractional Snow Cover Mesoscale | Fractional snow cover over mesoscale |
+| ABI-L2-LSAC | ABI Land Surface Albedo CONUS | Land surface albedo over CONUS |
+| ABI-L2-LSAF | ABI Land Surface Albedo Full Disk | Land surface albedo over full disk |
+| ABI-L2-LSAM | ABI Land Surface Albedo Mesoscale | Land surface albedo over mesoscale |
+| ABI-L2-LST2KMF | ABI Land Surface Temperature 2km Full Disk | Land surface temperature at 2km resolution over full disk |
+| ABI-L2-LSTC | ABI Land Surface Temperature CONUS | Land surface temperature over CONUS |
+| ABI-L2-LSTF | ABI Land Surface Temperature Full Disk | Land surface temperature over full disk |
+| ABI-L2-LSTM | ABI Land Surface Temperature Mesoscale | Land surface temperature over mesoscale |
+| ABI-L2-RSRC | ABI Reflected Shortwave Radiation CONUS | Top-of-atmosphere reflected shortwave radiation over CONUS |
+| ABI-L2-RSRF | ABI Reflected Shortwave Radiation Full Disk | Top-of-atmosphere reflected shortwave radiation over full disk |
+| ABI-L2-SSTF | ABI Sea Surface Temperature Full Disk | Sea surface (skin) temperature over full disk |
+
+---
+
+### Special Products
+
+| Product Code | Product Name | Description |
+|--------------|--------------|-------------|
+| ABI-L2-AICEF | ABI Antarctic Ice Concentration Full Disk | Sea ice concentration over Antarctica |
+| ABI-L2-AITAF | ABI Antarctic Ice/Land/Ocean Mask Full Disk | Surface type classification over Antarctica |
+
+---
+
+### Spectral Bands & Resolution
 
 <img width="617" alt="GOES-ABI-bands" src="https://github.com/spaceml-org/rs_tools/assets/33373979/93d673d1-2eca-4a4b-84a9-d9135e7d0dd7">
 
-### Level-1B: Data Quality Flag
+### Data Quality Flag
 
 The Data Quality Flag (DQF) is provided with each radiance file, and shows the following values:
 * 0 --> Good pixel quality
@@ -65,20 +209,6 @@ The Data Quality Flag (DQF) is provided with each radiance file, and shows the f
 The [clear sky mask product](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01503) uses the GOES ABI visible, near-infrared and infrared bands to create a binary cloud mask where each pixel is either *cloudy* or *clear*.
 
 ACM data is provided at the native 2km resolution on the ABI fixed grid for full disk, CONUS, and mesoscale coverage regions, at the same temporal resolution as ABI L1b data.
-
-### Naming Conventions
-GOES ABI Level 1b and 2 data are named according to the following [naming conventions](https://cimss.ssec.wisc.edu/goes/ABI_File_Naming_Conventions.pdf):
-
-\<SE\>\_\<DSN\>\_\<PID\>\_\<Obs Start Date & Time\>\_\<Obs End Date & Time\>\_\<Creation Date & Time\>.\<FE\>
-
-where:
-- SE = System Environment
-- DSN = Data Short Name
-- PID = Platform Identifier
-- Obs Start Date & Time = Observation Period Start Date & Time
-- Obs End Date & Time = Observation Period End Date & Time
-- Creation Date & Time = File Creation Date & Time
-- FE = File Extension
 
 ## Working with Level-1B Data
 
