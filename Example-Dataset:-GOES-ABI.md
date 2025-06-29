@@ -78,17 +78,17 @@ where:
 
 | Product Code | Product Name | Description | Notes | 
 |--------------|--------------|-------------|-------------|
-| ABI-L2-ACHA2KMC | ABI Cloud Height Algorithm 2km CONUS | Cloud top height, temperature, and pressure at 2km resolution over CONUS |
-| ABI-L2-ACHA2KMF | ABI Cloud Height Algorithm 2km Full Disk | Cloud top height, temperature, and pressure at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023 |
-| ABI-L2-ACHA2KMM | ABI Cloud Height Algorithm 2km Mesoscale | Cloud top height, temperature, and pressure at 2km resolution over mesoscale |
-| ABI-L2-ACHAC | ABI Cloud Height Algorithm CONUS | Cloud top height, temperature, and pressure over CONUS |
-| ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height, temperature, and pressure over full disk | 10 km resolution at nadir |
-| ABI-L2-ACHAM | ABI Cloud Height Algorithm Mesoscale | Cloud top height, temperature, and pressure over mesoscale |
-| ABI-L2-ACHP2KMC | ABI Cloud Height Algorithm Phase 2km CONUS | Cloud phase identification at 2km resolution over CONUS |
-| ABI-L2-ACHP2KMF | ABI Cloud Height Algorithm Phase 2km Full Disk | Cloud phase identification at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023 |
-| ABI-L2-ACHP2KMM | ABI Cloud Height Algorithm Phase 2km Mesoscale | Cloud phase identification at 2km resolution over mesoscale |
-| ABI-L2-ACHTF | ABI Cloud Height Algorithm Temperature Full Disk | Cloud top temperature over full disk |
-| ABI-L2-ACHTM | ABI Cloud Height Algorithm Temperature Mesoscale | Cloud top temperature over mesoscale |
+| ABI-L2-ACHA2KMC | ABI Cloud Height Algorithm 2km CONUS | Cloud top height at 2km resolution over CONUS |
+| ABI-L2-ACHA2KMF | ABI Cloud Height Algorithm 2km Full Disk | Cloud top height at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023 |
+| ABI-L2-ACHA2KMM | ABI Cloud Height Algorithm 2km Mesoscale | Cloud top height at 2km resolution over mesoscale |
+| ABI-L2-ACHAC | ABI Cloud Height Algorithm CONUS | Cloud top height over CONUS |
+| ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height over full disk | 10 km resolution at nadir |
+| ABI-L2-ACHAM | ABI Cloud Height Algorithm Mesoscale | Cloud top height over mesoscale |
+| ABI-L2-ACHP2KMC | ABI Cloud Height Phase Algorithm 2km CONUS | Cloud phase identification at 2km resolution over CONUS |
+| ABI-L2-ACHP2KMF | ABI Cloud Height Phase Algorithm 2km Full Disk | Cloud phase identification at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023 |
+| ABI-L2-ACHP2KMM | ABI Cloud Height Phase Algorithm 2km Mesoscale | Cloud phase identification at 2km resolution over mesoscale |
+| ABI-L2-ACHTF | ABI Cloud Height Temperature Algorithm Full Disk | Cloud top temperature over full disk |
+| ABI-L2-ACHTM | ABI Cloud Height Temperature Algorithm Mesoscale | Cloud top temperature over mesoscale |
 | ABI-L2-ACMC | ABI Clear Sky Mask CONUS | Clear sky mask identifying cloud-free pixels over CONUS |
 | ABI-L2-ACMF | ABI Clear Sky Mask Full Disk | Clear sky mask identifying cloud-free pixels over full disk |
 | ABI-L2-ACMM | ABI Clear Sky Mask Mesoscale | Clear sky mask identifying cloud-free pixels over mesoscale |
