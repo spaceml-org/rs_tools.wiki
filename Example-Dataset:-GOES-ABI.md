@@ -84,8 +84,8 @@ where:
 | ABI-L2-ACHAC | ABI Cloud Height Algorithm CONUS | Cloud top height, temperature, and pressure over CONUS |
 | ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height, temperature, and pressure over full disk | 10 km resolution at nadir. |
 | ABI-L2-ACHAM | ABI Cloud Height Algorithm Mesoscale | Cloud top height, temperature, and pressure over mesoscale |
-| ABI-L2-ACHP2KMC | ABI Cloud Height Algorithm Phase 2km CONUS | Cloud phase identification at 2km resolution over CONUS | Available on AWS from mid October 2024, after launch of GOES-19. | 
-| ABI-L2-ACHP2KMF | ABI Cloud Height Algorithm Phase 2km Full Disk | Cloud phase identification at 2km resolution over full disk | Available on AWS from mid October 2024, after launch of GOES-19. | Available on AWS from mid October 2024, and via goes2go from April 2023.|
+| ABI-L2-ACHP2KMC | ABI Cloud Height Algorithm Phase 2km CONUS | Cloud phase identification at 2km resolution over CONUS |
+| ABI-L2-ACHP2KMF | ABI Cloud Height Algorithm Phase 2km Full Disk | Cloud phase identification at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023.|
 | ABI-L2-ACHP2KMM | ABI Cloud Height Algorithm Phase 2km Mesoscale | Cloud phase identification at 2km resolution over mesoscale |
 | ABI-L2-ACHTF | ABI Cloud Height Algorithm Temperature Full Disk | Cloud top temperature over full disk |
 | ABI-L2-ACHTM | ABI Cloud Height Algorithm Temperature Mesoscale | Cloud top temperature over mesoscale |
@@ -98,7 +98,7 @@ where:
 | ABI-L2-CCLC | ABI Cloud Cover Layers CONUS | Multi-layer cloud detection over CONUS |
 | ABI-L2-CCLF | ABI Cloud Cover Layers Full Disk | Multi-layer cloud detection over full disk |
 | ABI-L2-CCLM | ABI Cloud Cover Layers Mesoscale | Multi-layer cloud detection over mesoscale |
-| ABI-L2-COD2KMF | ABI Cloud Optical Depth 2km Full Disk | Cloud optical depth at 2km resolution over full disk |
+| ABI-L2-COD2KMF | ABI Cloud Optical Depth 2km Full Disk | Cloud optical depth at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023.|
 | ABI-L2-CODC | ABI Cloud Optical Depth CONUS | Cloud optical depth over CONUS |
 | ABI-L2-CODF | ABI Cloud Optical Depth Full Disk | Cloud optical depth over full disk |
 | ABI-L2-CPSC | ABI Cloud Particle Size CONUS | Cloud particle effective radius over CONUS |
