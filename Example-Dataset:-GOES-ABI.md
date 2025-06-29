@@ -62,7 +62,7 @@ where:
 
 ---
 
-### Level 1b Products (Radiances)
+### Level 1b Radiances
 
 | Product Code | Product Name | Description |
 |--------------|--------------|-------------|
