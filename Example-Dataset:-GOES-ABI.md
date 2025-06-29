@@ -82,7 +82,7 @@ where:
 | ABI-L2-ACHA2KMF | ABI Cloud Height Algorithm 2km Full Disk | Cloud top height, temperature, and pressure at 2km resolution over full disk |
 | ABI-L2-ACHA2KMM | ABI Cloud Height Algorithm 2km Mesoscale | Cloud top height, temperature, and pressure at 2km resolution over mesoscale |
 | ABI-L2-ACHAC | ABI Cloud Height Algorithm CONUS | Cloud top height, temperature, and pressure over CONUS |
-| ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height, temperature, and pressure over full disk |
+| ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height, temperature, and pressure over full disk. 10 km resolution at nadir. |
 | ABI-L2-ACHAM | ABI Cloud Height Algorithm Mesoscale | Cloud top height, temperature, and pressure over mesoscale |
 | ABI-L2-ACHP2KMC | ABI Cloud Height Algorithm Phase 2km CONUS | Cloud phase identification at 2km resolution over CONUS |
 | ABI-L2-ACHP2KMF | ABI Cloud Height Algorithm Phase 2km Full Disk | Cloud phase identification at 2km resolution over full disk |
