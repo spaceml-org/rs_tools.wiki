@@ -84,28 +84,36 @@ where:
 | ABI-L2-ACHAC | ABI Cloud Height Algorithm CONUS | Cloud top height over CONUS |
 | ABI-L2-ACHAF | ABI Cloud Height Algorithm Full Disk | Cloud top height over full disk | 10 km resolution at nadir |
 | ABI-L2-ACHAM | ABI Cloud Height Algorithm Mesoscale | Cloud top height over mesoscale |
-| ABI-L2-ACHP2KMC | ABI Cloud Height Phase Algorithm 2km CONUS | Cloud phase identification at 2km resolution over CONUS |
-| ABI-L2-ACHP2KMF | ABI Cloud Height Phase Algorithm 2km Full Disk | Cloud phase identification at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023 |
-| ABI-L2-ACHP2KMM | ABI Cloud Height Phase Algorithm 2km Mesoscale | Cloud phase identification at 2km resolution over mesoscale |
-| ABI-L2-ACHTF | ABI Cloud Height Temperature Algorithm Full Disk | Cloud top temperature over full disk |
+
+| ABI-L2-ACHP2KMC | ABI Cloud Height Pressure Algorithm 2km CONUS | Cloud top pressure at 2km resolution over CONUS |
+| ABI-L2-ACHP2KMF | ABI Cloud Height Pressure Algorithm 2km Full Disk | Cloud top pressure at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023 |
+| ABI-L2-ACHP2KMM | ABI Cloud Height Pressure Algorithm 2km Mesoscale | Cloud top pressure at 2km resolution over mesoscale |
+
+| ABI-L2-ACHTF | ABI Cloud Height Temperature Algorithm Full Disk | Cloud top temperature over full disk | Available on AWS from mid October 2024. 2 km resolution at nadir |
 | ABI-L2-ACHTM | ABI Cloud Height Temperature Algorithm Mesoscale | Cloud top temperature over mesoscale |
+
 | ABI-L2-ACMC | ABI Clear Sky Mask CONUS | Clear sky mask identifying cloud-free pixels over CONUS |
-| ABI-L2-ACMF | ABI Clear Sky Mask Full Disk | Clear sky mask identifying cloud-free pixels over full disk |
+| ABI-L2-ACMF | ABI Clear Sky Mask Full Disk | Clear sky mask identifying cloud-free pixels over full disk | Available on AWS from mid October 2024. 2 km resolution at nadir  |
 | ABI-L2-ACMM | ABI Clear Sky Mask Mesoscale | Clear sky mask identifying cloud-free pixels over mesoscale |
+
 | ABI-L2-ACTPC | ABI Cloud Top Phase CONUS | Cloud phase (ice/water/mixed) identification over CONUS |
-| ABI-L2-ACTPF | ABI Cloud Top Phase Full Disk | Cloud phase (ice/water/mixed) identification over full disk |
+| ABI-L2-ACTPF | ABI Cloud Top Phase Full Disk | Cloud phase (ice/water/mixed) identification over full disk | Available on AWS from mid October 2024. 2 km resolution at nadir |
 | ABI-L2-ACTPM | ABI Cloud Top Phase Mesoscale | Cloud phase (ice/water/mixed) identification over mesoscale |
+
 | ABI-L2-CCLC | ABI Cloud Cover Layers CONUS | Multi-layer cloud detection over CONUS |
-| ABI-L2-CCLF | ABI Cloud Cover Layers Full Disk | Multi-layer cloud detection over full disk |
+| ABI-L2-CCLF | ABI Cloud Cover Layers Full Disk | Multi-layer cloud detection over full disk | Available on AWS from mid October 2024, and via goes2go from June 2023. 10 km resolution at nadir |
 | ABI-L2-CCLM | ABI Cloud Cover Layers Mesoscale | Multi-layer cloud detection over mesoscale |
-| ABI-L2-COD2KMF | ABI Cloud Optical Depth 2km Full Disk | Cloud optical depth at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023 |
+
+| ABI-L2-COD2KMF | ABI Cloud Optical Depth 2km Full Disk | Cloud optical depth at 2km resolution over full disk | Available on AWS from mid October 2024, and via goes2go from April 2023. 2 km resolution at nadir |
 | ABI-L2-CODC | ABI Cloud Optical Depth CONUS | Cloud optical depth over CONUS |
 | ABI-L2-CODF | ABI Cloud Optical Depth Full Disk | Cloud optical depth over full disk |
+
 | ABI-L2-CPSC | ABI Cloud Particle Size CONUS | Cloud particle effective radius over CONUS |
-| ABI-L2-CPSF | ABI Cloud Particle Size Full Disk | Cloud particle effective radius over full disk |
+| ABI-L2-CPSF | ABI Cloud Particle Size Full Disk | Cloud particle effective radius over full disk | Available on AWS from mid October 2024. 2 km resolution at nadir |
 | ABI-L2-CPSM | ABI Cloud Particle Size Mesoscale | Cloud particle effective radius over mesoscale |
+
 | ABI-L2-CTPC | ABI Cloud Top Pressure CONUS | Cloud top pressure over CONUS |
-| ABI-L2-CTPF | ABI Cloud Top Pressure Full Disk | Cloud top pressure over full disk |
+| ABI-L2-CTPF | ABI Cloud Top Pressure Full Disk | Cloud top pressure over full disk | Available on AWS from mid October 2024. 10 km resolution at nadir |
 
 ---
 
