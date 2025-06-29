@@ -205,11 +205,6 @@ The Data Quality Flag (DQF) is provided with each radiance file, and shows the f
 * 3 --> No value pixel quality
 * 4 --> Focal Plane Temperature Threshold Exceeded
 
-### Level 2: Clear Sky Mask (ACM)
-The [clear sky mask product](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01503) uses the GOES ABI visible, near-infrared and infrared bands to create a binary cloud mask where each pixel is either *cloudy* or *clear*.
-
-ACM data is provided at the native 2km resolution on the ABI fixed grid for full disk, CONUS, and mesoscale coverage regions, at the same temporal resolution as ABI L1b data.
-
 ## Working with Level-1B Data
 
 GOES/ABI radiances are provided in $mW/m^2/sr/cm^{-1}$, i.e. the data is normalised to wavenumbers. In order to convert the data to $W/m^2/sr/um$, the data needs to be multiplied by $10^{-7}$; $mW = 10^{-3} W$, $cm^{-1} = 10^4 {um}$.
